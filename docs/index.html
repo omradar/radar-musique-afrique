@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Radar Musique Afrique</title>
+  <title>Africa Music Radar</title>
   <meta name="description" content="Actus, business et industrie de la musique africaine, mises à jour toutes les 6 heures.">
-  <meta name="theme-color" content="#F5F2EC" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0B0B0C">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,24 +13,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <div>
-        <h1 id="title"></h1>
-        <p id="tagline" class="tagline"></p>
-      </div>
-      <div class="lang" role="group" aria-label="Language">
-        <button data-lang="fr">FR</button>
-        <button data-lang="en">EN</button>
-      </div>
-    </div>
-    <nav class="wrap tabs">
-      <button data-tab="news"></button>
-      <button data-tab="newsletters"></button>
-      <button data-tab="sources"></button>
-    </nav>
-  </header>
+  <a class="skip" href="#main" id="skip"></a>
 
+  <!-- Bandeau « Dernières 6 h » tout en haut, comme la barre utilitaire d'un magazine -->
   <div id="ticker" class="ticker" hidden>
     <div class="wrap ticker-in">
       <span class="ticker-label"><span class="ping" aria-hidden="true"></span><span id="ticker-label"></span></span>
@@ -39,8 +23,61 @@
     </div>
   </div>
 
-  <main class="wrap">
-    <section id="tab-news">
+  <!-- Masthead noir : logo, date du jour, bascule de langue -->
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <p id="today" class="mast-date"></p>
+      <a href="#" class="logo" id="logo" aria-label="Africa Music Radar"></a>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="fr">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation des rubriques, collante -->
+  <nav class="nav" aria-label="Rubriques">
+    <div class="wrap nav-in" id="nav"></div>
+  </nav>
+
+  <main id="main" class="wrap">
+    <!-- En-tête de rubrique (pages Business, Streaming, etc.) -->
+    <header id="section-head" class="section-head" hidden>
+      <p id="section-kicker" class="kicker"></p>
+      <h1 id="section-title"></h1>
+      <p id="section-count" class="section-count"></p>
+    </header>
+
+    <!-- Accueil -->
+    <div id="home">
+      <section class="hero" aria-labelledby="hero-label">
+        <div class="hero-main">
+          <h2 id="hero-label" class="rail-label"></h2>
+          <div id="lead"></div>
+          <div id="seconds" class="seconds"></div>
+        </div>
+        <aside class="hero-side" aria-labelledby="fil-label">
+          <h2 id="fil-label" class="rail-label"></h2>
+          <ol id="fil" class="fil"></ol>
+        </aside>
+      </section>
+
+      <div id="rails"></div>
+
+      <section id="nl-band" class="nl-band" hidden>
+        <div class="nl-band-in">
+          <p id="nl-band-kicker" class="kicker"></p>
+          <h2 id="nl-band-title"></h2>
+          <p id="nl-band-date" class="nl-band-date"></p>
+          <a id="nl-band-link" class="btn"></a>
+        </div>
+      </section>
+
+      <h2 id="all-label" class="block-title"></h2>
+    </div>
+
+    <!-- Fil complet avec filtres (accueil et rubriques) -->
+    <section id="feed">
       <div class="filters">
         <input id="f-search" type="search">
         <select id="f-category"></select>
@@ -49,7 +86,7 @@
         <select id="f-period"></select>
         <label class="check"><input id="f-hide" type="checkbox"> <span id="l-hide"></span></label>
       </div>
-      <p id="count" class="muted"></p>
+      <p id="count" class="count"></p>
       <div id="list"></div>
       <button id="more" class="more" hidden></button>
     </section>
@@ -64,7 +101,12 @@
     </section>
   </main>
 
-  <footer class="wrap foot" id="footer"></footer>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="logo logo-sm" id="foot-logo"></span>
+      <p id="footer"></p>
+    </div>
+  </footer>
   <script src="app.js"></script>
 </body>
 </html>
