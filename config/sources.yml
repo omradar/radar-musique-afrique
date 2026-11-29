@@ -219,11 +219,101 @@ music_keywords:
   - youssou
   - baaba maal
   - wally seck
+  # Ajouts du 29 nov. 2026 : mots clairement musicaux, pour que les mots ambigus ne soient plus nécessaires
+  - musician
+  - musicienne
+  - song
+  - songwriter
+  - songwriting
+  - singers
+  - sings
+  - chante
+  - chantent
+  - chanter
+  - chorale
+  - choir
+  - orchestra
+  - record label
+  - maison de disques
+  - disque d'or
+  - disque de platine
+  - mixtape
+  - remix
+  - beatmaker
+  - dj
+  - edm
+  - jazz
+  - reggae
+  - rap
+  - afropop
+  - afro-pop
+  - highlife
+  - zouk
+  - ndombolo
+  - soukous
+  - makossa
+  - taarab
+  - kwaito
+  - gqom
+  - maskandi
+  - chaabi
+  - malouf
+  - gnaoua
+  - gnawa
+  - grammy
+  - grammys
+  - afrima
+  - headies
+  - setlist
+  - playlist
+  - tour dates
+  - sound system
+  - luth
+  - kora
+  - balafon
+  - djembé
+  - choral
+  - afro-urban
+  - urban awards
+  - meilleur artiste
+  - best artist
+  - revenus des artistes
+  - artists' revenue
+  - artist royalties
+  - music festival
+  - festival de musique
+  - festival musical
+  # festivals de musique africains (le mot « festival » seul ne suffit plus)
+  - sauti za busara
+  - timeless festival
+  - wecasablanca
+  - mawazine
+  - festival gnaoua
+  - visa for music
+  - mizikin
+  - marafiki festival
+  - nyege nyege
+  - femua
+  - lake of stars
+  - afrochella
+  - afrofuture
+  - detty december
+  - felabration
+  - cape town jazz
+  - joy of jazz
+  - oppikoppi
+  - rocking the daisies
+  - koleka
+  - kriol jazz
+  - atlantic music expo
+  - fespam
 
 # ---------- Filtres : ne garder que les actualités africaines et musicales ----------
 # Trois portes dans scripts/collect.py, appliquées à chaque article (et à l'historique à chaque passage) :
 #   1. pas de spam : titres trop courts, pages de commentaires, motifs de blocked_title_patterns
-#   2. musique : un mot de music_keywords, ou un mot ambigu (festival, label...) sans signal non musical
+#   2. musique : un mot de music_keywords dans le titre, ou dans l'extrait si le titre ne contient aucun
+#      terme de non_music_terms. Depuis le 29 nov. 2026, un mot ambigu seul (festival, artiste, label...)
+#      ne suffit plus : il faisait entrer festivals d'humour, biennales d'art, cirque, blockchain, etc.
 #   3. Afrique : un terme de africa_terms, sauf pour les sources marquées africa: true
 # Les mots sont cherchés en mots entiers (pluriel en s ou x accepté), sans accent obligatoire : écris les deux formes.
 # Le dernier passage écrit data/rejected.json (compteurs et titres rejetés) pour régler ces listes.
@@ -234,6 +324,7 @@ filters:
     - '^re: '
     - ' - audiomack$'          # pages de profil d'artistes, pas des actualités
     - '^\s*[-–|]'              # titre vide ou réduit au nom du site ("- Afropop Worldwide")
+  weak_keywords_alone: false   # true pour revenir à l'ancien comportement (mot ambigu seul accepté)
   ambiguous_music_keywords:
     - artiste
     - artist
@@ -245,7 +336,7 @@ filters:
     - tamasha
     - msanii
     - espetáculo
-  non_music_terms:             # annulent un mot ambigu (jamais un mot musical fort)
+  non_music_terms:             # dans le titre, annulent un mot musical qui n'apparaît que dans l'extrait
     - fifa
     - world cup
     - coupe du monde
@@ -288,6 +379,46 @@ filters:
     - parliamentary
     - parlement
     - polls
+    # Ajouts du 29 nov. 2026 (faux positifs relevés dans l'historique)
+    - hollywood
+    - biopic
+    - docuseries
+    - série
+    - series
+    - comedy
+    - comédie
+    - humour
+    - humor
+    - cirque
+    - circus
+    - biennale
+    - art contemporain
+    - contemporary art
+    - painting
+    - peinture
+    - exposition
+    - exhibition
+    - galerie
+    - gallery
+    - littérature
+    - littératures
+    - literature
+    - livre
+    - book
+    - blockchain
+    - tech
+    - fintech
+    - automobile
+    - industrie automobile
+    - jiu-jitsu
+    - mode
+    - fashion
+    - défilé
+    - traffic
+    - prosecutors
+    - remanded
+    - campaign
+    - campagne
   african_publishers:          # éditeurs africains vus via Google ou Bing : ils n'ont pas besoin de citer un pays
     - Tooxclusive
     - Camer.be
@@ -486,6 +617,20 @@ filters:
     - dip doundou guiss
     - sidiki diabaté
     - sidiki diabate
+    - joshua baraka
+    - okyeame kwame
+    - cysoul
+    - mia guissé
+    - mia guisse
+    - omar pène
+    - omar pene
+    - a'salfo
+    - aby ndour
+    - coumba gawlo
+    - zuchu
+    - macky2
+    - ssaru
+    - wakadinali
   africa_terms:
     # continent et régions
     - africa

@@ -125,6 +125,7 @@ class Gates:
         self.african_publishers = term_regex(f.get("african_publishers", []))
         self.blocked = [re.compile(p, re.I) for p in f.get("blocked_title_patterns", [])]
         self.min_title = f.get("min_title_chars", 15)
+        self.weak_alone = f.get("weak_keywords_alone", False)
         self.rejected = []  # (raison, source, titre) pour régler les filtres
         self.counts = {}
 
@@ -139,13 +140,17 @@ class Gates:
             return True
         return any(p.search(title) for p in self.blocked)
 
-    def music_ok(self, text):
-        if self.music_strong and self.music_strong.search(text):
+    def music_ok(self, title, text):
+        """title et text sont déjà passés par prep(). text = titre + extrait."""
+        strong = lambda t: (self.music_strong and self.music_strong.search(t)) or (self.artists and self.artists.search(t))
+        off_topic_title = bool(self.non_music and self.non_music.search(title))
+        if strong(title):
             return True
-        if self.artists and self.artists.search(text):  # un artiste africain connu vaut signal musical
-            return True
-        # mot ambigu (festival, label, streaming...) : accepté seulement sans signal sport, cinéma, etc.
-        return bool(self.music_weak and self.music_weak.search(text)) and not (
+        if strong(text):
+            # musique seulement dans l'extrait : refusé si le titre annonce un autre sujet (cinéma, sport, art...)
+            return not off_topic_title
+        # mot ambigu (festival, label...) seul : refusé par défaut depuis le 29 nov. 2026
+        return bool(self.weak_alone and self.music_weak and self.music_weak.search(text)) and not (
             self.non_music and self.non_music.search(text)
         )
 
@@ -159,7 +164,7 @@ class Gates:
         if self.is_junk(title, url):
             return self.reject("spam", source, title)
         text = prep(title + " " + summary)
-        if needs_music and not self.music_ok(text):
+        if needs_music and not self.music_ok(prep(title), text):
             return self.reject("pas musique", source, title)
         publisher_ok = bool(self.african_publishers and self.african_publishers.search(prep(source)))
         if not (africa_exempt or publisher_ok) and not self.africa_ok(text):

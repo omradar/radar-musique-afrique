@@ -43,7 +43,7 @@ Après le premier passage, cherche dans le site les cinq sujets déjà traités 
 Chaque article passe trois portes dans `scripts/collect.py` (réglages dans la section `filters` de `config/sources.yml`) :
 
 1. **Pas de spam** : titres trop courts, pages de commentaires, motifs de `blocked_title_patterns`.
-2. **Musique** : un mot de `music_keywords` ou un artiste de `african_artists`. Les mots ambigus (festival, label, artiste...) ne suffisent que sans signal sport, cinéma, théâtre ou politique (`non_music_terms`).
+2. **Musique** : un mot de `music_keywords` ou un artiste de `african_artists` dans le titre. S'il n'apparaît que dans l'extrait, l'article passe seulement si le titre ne contient aucun terme de `non_music_terms` (sport, cinéma, art, humour, tech...). Depuis le 29 nov. 2026, un mot ambigu seul (festival, label, artiste...) ne suffit plus : pour garder un festival de musique, ajoute son nom à `music_keywords`.
 3. **Afrique** : un terme de `africa_terms` (pays, ville, genre, plateforme, institution) ou un artiste de `african_artists`. Les médias africains en sont dispensés : sources marquées `africa: true`, et éditeurs de `african_publishers` quand ils arrivent par Google ou Bing.
 
 Les mots sont cherchés en mots entiers (plus de "clip" dans "éclipse"). Les agrégateurs Google et Bing sont toujours filtrés sur les deux critères. Une nouvelle source ajoutée sans `africa: true` est filtrée par défaut. À chaque passage, les mêmes règles sont appliquées à l'historique : un article qui ne passe plus est retiré.
