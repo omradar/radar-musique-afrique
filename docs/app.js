@@ -340,7 +340,7 @@ function renderSources() {
   $("src-list").replaceChildren(...state.health.map((s) =>
     el("div", { cls: "card" }, [
       el("div", { cls: "row" }, [
-        el("strong", { text: s.name }),
+        el("strong", {}, [s.homepage ? el("a", { text: s.name, href: s.homepage }) : document.createTextNode(s.name)]),
         el("span", { cls: s.ok ? "status-ok" : "status-ko", text: s.ok ? `${L.ok} · ${s.items}/${s.fetched === undefined ? "?" : s.fetched} ${L.items}${s.fallback ? " · " + L.relay : ""}` : `${L.ko} · ${s.error || ""}` }),
       ]),
     ])

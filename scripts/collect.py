@@ -11,8 +11,11 @@ import difflib
 import hashlib
 import html
 import json
+import random
 import re
 import sys
+import threading
+import time
 import warnings
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -40,7 +43,35 @@ TRACKING_KEYS = {"fbclid", "gclid", "ref"}
 
 # ---------- utilitaires ----------
 
+# Google Actualités bloque (erreur 429) quand trop de demandes arrivent ensemble : une seule à la
+# fois, espacées, avec de nouveaux essais. Après trop de refus, on arrête jusqu'au prochain passage.
+GOOGLE_HOST = "news.google.com"
+GOOGLE_GAP = 2.0            # secondes entre deux demandes
+GOOGLE_RETRIES = (20, 60)   # attentes avant le 2e puis le 3e essai
+GOOGLE_MAX_BLOCKED = 3      # demandes abandonnées avant d'arrêter d'insister
+GOOGLE_BLOCKED_MSG = "Google Actualités limite nos demandes, nouvel essai au prochain passage"
+_google_lock = threading.Lock()
+_google = {"last": 0.0, "blocked": 0}
+
+
 def http_get(url, timeout):
+    if urlparse(url).netloc != GOOGLE_HOST:
+        return _http_get(url, timeout)[:2]
+    with _google_lock:
+        for wait in (0, *GOOGLE_RETRIES):
+            if _google["blocked"] >= GOOGLE_MAX_BLOCKED:
+                return None, GOOGLE_BLOCKED_MSG
+            time.sleep(max(wait, _google["last"] + GOOGLE_GAP + random.uniform(0, 1) - time.monotonic(), 0))
+            content, err, status = _http_get(url, timeout)
+            _google["last"] = time.monotonic()
+            if status not in (429, 503):
+                return content, err
+        _google["blocked"] += 1
+        return None, GOOGLE_BLOCKED_MSG
+
+
+def _http_get(url, timeout):
+    """Renvoie (contenu, erreur, code HTTP)."""
     try:
         r = requests.get(
             url,
@@ -48,9 +79,10 @@ def http_get(url, timeout):
             timeout=timeout,
         )
         r.raise_for_status()
-        return r.content, None
+        return r.content, None, r.status_code
     except Exception as e:  # noqa: BLE001
-        return None, f"{type(e).__name__}: {e}"[:200]
+        status = getattr(getattr(e, "response", None), "status_code", None)
+        return None, f"{type(e).__name__}: {e}"[:200], status
 
 
 def clean_text(raw):
@@ -277,7 +309,8 @@ def fetch_feed(url, timeout):
     if err:
         return None, err
     parsed = feedparser.parse(data)
-    if not parsed.entries:
+    # Une recherche Google valide mais sans résultat n'est pas une panne : rien de neuf, c'est tout
+    if not parsed.entries and not (parsed.version and urlparse(url).netloc == GOOGLE_HOST):
         return None, "flux vide ou illisible"
     return parsed, None
 
@@ -297,7 +330,7 @@ def run_job(job, cfg, cache, now, gates):
     s = cfg["settings"]
     result = {
         "id": job["id"], "name": job["name"], "ok": False, "items": 0, "fetched": 0,
-        "feed": job.get("feed"), "fallback": False, "error": None,
+        "feed": job.get("feed"), "fallback": False, "error": None, "homepage": job.get("homepage"),
     }
     feed_url = job.get("feed")
     if not feed_url and job.get("homepage"):

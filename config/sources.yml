@@ -32,8 +32,8 @@ sources:
   - {id: mbw, name: Music Business Worldwide, homepage: "https://www.musicbusinessworldwide.com", lang: en, tier: 1, kind: secondary, verify: false, keywords: true}
   - {id: ifpi, name: IFPI, homepage: "https://www.ifpi.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true}
   - {id: midia, name: MIDiA Research, homepage: "https://www.midiaresearch.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false}
-  - {id: allafrica-fr, name: allAfrica (FR), homepage: "https://fr.allafrica.com", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
-  - {id: allafrica-en, name: allAfrica (EN), homepage: "https://allafrica.com", lang: en, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
+  - {id: allafrica-fr, name: allAfrica (FR), homepage: "https://fr.allafrica.com", feed: "https://fr.allafrica.com/tools/headlines/rdf/music/headlines.rdf", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
+  - {id: allafrica-en, name: allAfrica (EN), homepage: "https://allafrica.com", feed: "https://allafrica.com/tools/headlines/rdf/music/headlines.rdf", lang: en, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: financialafrik, name: Financial Afrik, homepage: "https://www.financialafrik.com", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: wearetech, name: We Are Tech Africa, homepage: "https://www.wearetech.africa", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: businessday, name: BusinessDay Nigeria, homepage: "https://businessday.ng", lang: en, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
