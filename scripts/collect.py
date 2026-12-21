@@ -325,7 +325,7 @@ def fetch_feed(url, timeout):
         return None, err
     parsed = feedparser.parse(data)
     # Une recherche Google valide mais sans résultat n'est pas une panne : rien de neuf, c'est tout
-    if not parsed.entries and not (parsed.version and urlparse(url).netloc == GOOGLE_HOST):
+    if not parsed.entries and not (parsed.get("version") and urlparse(url).netloc == GOOGLE_HOST):
         return None, "flux vide ou illisible"
     return parsed, None
 
@@ -339,6 +339,17 @@ def google_site_url(job):
     return "https://news.google.com/rss/search?" + urlencode(
         {"q": f"site:{domain}{terms} when:30d", "hl": job["lang"], "gl": gl, "ceid": f"{gl}:{job['lang']}"}
     )
+
+
+def safe_job(job, cfg, cache, now, gates):
+    """Une source qui plante est notée en erreur, elle n'arrête jamais toute la collecte."""
+    try:
+        return run_job(job, cfg, cache, now, gates)
+    except Exception as e:  # noqa: BLE001
+        return {
+            "id": job["id"], "name": job["name"], "ok": False, "items": 0, "fetched": 0, "feed": job.get("feed"),
+            "fallback": False, "error": f"{type(e).__name__}: {e}"[:200], "homepage": job.get("homepage"),
+        }, []
 
 
 def run_job(job, cfg, cache, now, gates):
@@ -438,7 +449,7 @@ def main():
     gates = Gates(cfg)
 
     with ThreadPoolExecutor(max_workers=cfg["settings"].get("workers", 8)) as pool:
-        outcomes = list(pool.map(lambda j: run_job(j, cfg, cache, now, gates), jobs))
+        outcomes = list(pool.map(lambda j: safe_job(j, cfg, cache, now, gates), jobs))
 
     health = [r for r, _ in outcomes]
     fresh = [a for _, arts in outcomes for a in arts]
