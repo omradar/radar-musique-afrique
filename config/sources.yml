@@ -29,9 +29,9 @@ sources:
   - {id: musicinafrica, name: Music In Africa, homepage: "https://www.musicinafrica.net", lang: en, tier: 1, kind: secondary, verify: false, keywords: false, africa: true}
   - {id: afropop, name: Afropop Worldwide, homepage: "https://afropop.org", lang: en, tier: 1, kind: secondary, verify: false, keywords: false, africa: true}
   - {id: okayafrica, name: OkayAfrica, homepage: "https://www.okayafrica.com", lang: en, tier: 1, kind: secondary, verify: false, keywords: false, africa: true}
-  - {id: mbw, name: Music Business Worldwide, homepage: "https://www.musicbusinessworldwide.com", lang: en, tier: 1, kind: secondary, verify: false, keywords: true}
-  - {id: ifpi, name: IFPI, homepage: "https://www.ifpi.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true}
-  - {id: midia, name: MIDiA Research, homepage: "https://www.midiaresearch.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false}
+  - {id: mbw, name: Music Business Worldwide, homepage: "https://www.musicbusinessworldwide.com", lang: en, tier: 1, kind: secondary, verify: false, keywords: true, world: true}
+  - {id: ifpi, name: IFPI, homepage: "https://www.ifpi.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true, world: true}
+  - {id: midia, name: MIDiA Research, homepage: "https://www.midiaresearch.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false, world: true}
   - {id: allafrica-fr, name: allAfrica (FR), homepage: "https://fr.allafrica.com", feed: "https://fr.allafrica.com/tools/headlines/rdf/music/headlines.rdf", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: allafrica-en, name: allAfrica (EN), homepage: "https://allafrica.com", feed: "https://allafrica.com/tools/headlines/rdf/music/headlines.rdf", lang: en, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: financialafrik, name: Financial Afrik, homepage: "https://www.financialafrik.com", lang: fr, tier: 1, kind: secondary, verify: false, keywords: true, africa: true}
@@ -59,7 +59,7 @@ sources:
   - {id: jeuneafrique, name: Jeune Afrique, homepage: "https://www.jeuneafrique.com", lang: fr, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: rfi-afrique, name: RFI Afrique, homepage: "https://www.rfi.fr/fr/afrique", feed: "https://www.rfi.fr/fr/afrique/rss", lang: fr, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: africareport, name: The Africa Report, homepage: "https://www.theafricareport.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
-  - {id: billboard, name: Billboard, homepage: "https://www.billboard.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
+  - {id: billboard, name: Billboard, homepage: "https://www.billboard.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, world: true}
   - {id: ghanaweb, name: GhanaWeb, homepage: "https://www.ghanaweb.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
 
   # ---------- Niveau 3 : à recouper ----------
@@ -73,8 +73,8 @@ sources:
   - {id: cosoma, name: COSOMA, homepage: "https://blog.cosoma.mw", lang: en, tier: 1, kind: primary, verify: false, keywords: false, africa: true}
   - {id: oapi, name: OAPI, homepage: "https://oapi.int/en", lang: fr, tier: 1, kind: primary, verify: false, keywords: true, africa: true}
   - {id: aripo, name: ARIPO, homepage: "https://www.aripo.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true, africa: true}
-  - {id: cisac, name: CISAC, homepage: "https://www.cisac.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true}
-  - {id: loudandclear, name: Spotify Loud & Clear, homepage: "https://loudandclear.byspotify.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false}
+  - {id: cisac, name: CISAC, homepage: "https://www.cisac.org", lang: en, tier: 1, kind: primary, verify: false, keywords: true, world: true}
+  - {id: loudandclear, name: Spotify Loud & Clear, homepage: "https://loudandclear.byspotify.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false, world: true}
   - {id: pwc-africa-eum, name: PwC Africa Entertainment & Media Outlook, homepage: "https://www.pwc.com/ng/en/publications/entertainment-and-media-outlook.html", lang: en, tier: 1, kind: primary, verify: false, keywords: true, africa: true}
   - {id: ifacca, name: IFACCA, homepage: "https://ifacca.org/news", lang: en, tier: 1, kind: primary, verify: false, keywords: true}
   - {id: adams-africa, name: Adams & Adams IP Africa, homepage: "https://www.adams.africa", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
@@ -87,11 +87,11 @@ sources:
   - {id: techpoint, name: Techpoint Africa, homepage: "https://techpoint.africa", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: disrupt-africa, name: Disrupt Africa, homepage: "https://disrupt-africa.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
   - {id: techeconomy, name: Techeconomy, homepage: "https://techeconomy.ng", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, africa: true}
-  - {id: pollstar, name: Pollstar, homepage: "https://news.pollstar.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
-  - {id: iq-mag, name: IQ Magazine, homepage: "https://www.iq-mag.net", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
+  - {id: pollstar, name: Pollstar, homepage: "https://news.pollstar.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, world: true}
+  - {id: iq-mag, name: IQ Magazine, homepage: "https://www.iq-mag.net", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, world: true}
   - {id: festival-insights, name: Festival Insights, homepage: "https://festivalinsights.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
   - {id: ticketing-business, name: The Ticketing Business, homepage: "https://www.theticketingbusiness.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
-  - {id: hypebot, name: Hypebot, homepage: "https://www.hypebot.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true}
+  - {id: hypebot, name: Hypebot, homepage: "https://www.hypebot.com", lang: en, tier: 2, kind: secondary, verify: false, keywords: true, world: true}
   - {id: audiomack-creators, name: Audiomack Creators, homepage: "https://creators.audiomack.com", lang: en, tier: 1, kind: primary, verify: false, keywords: false, africa: true}
 
   # ---------- Ajout 26 oct. : couverture géographique ----------
@@ -319,6 +319,15 @@ music_keywords:
 # Le dernier passage écrit data/rejected.json (compteurs et titres rejetés) pour régler ces listes.
 filters:
   min_title_chars: 15
+  # Règle « Monde » (22 déc. 2026) : un article refusé par les portes musique ou Afrique est gardé dans
+  # la rubrique Monde si sa source porte world: true ET si son titre contient
+  #   un terme de south, OU un terme de actors et un terme de stakes, sans terme de excluded.
+  # Jamais sur l'accueil ni dans la newsletter automatique. Réglage : data/rejected.json.
+  world:
+    south: [global south, emerging market, diaspora]
+    actors: [spotify, youtube, apple music, amazon music, tiktok, deezer, soundcloud, suno, udio, live nation, ticketmaster, universal, umg, sony music, warner, ifpi, cisac, merlin, believe, distrokid, dsp, label, independent, songwriter, publisher, stream, streaming, ai music]
+    stakes: [royalty, royalties, payout, pay, paying, payment, revenue, license, licensing, copyright, ruling, court, policy, fraud, price, subscription, weighted, value, market share, forecast, acquire, acquisition, stake, ban, banned, exclude, block, transform]
+    excluded: [sue, sued, lawsuit, podcast, prediction, wrapped]
   blocked_title_patterns:
     - '^comment on '
     - '^re: '

@@ -91,6 +91,8 @@ main.wrap>.section-head{padding:24px 0 32px}
 main.wrap>#feed,main.wrap>#tab-newsletters,main.wrap>#tab-sources{border-top:0;padding-bottom:64px}
 main.wrap>#home{border-top:2px solid var(--border-strong)}
 .section-head h1{font-weight:700;font-size:clamp(44px,8vw,96px);line-height:1;letter-spacing:-.035em}
+.section-intro{margin-top:12px;font-size:19px;line-height:1.4;max-width:36em}
+.section-intro:empty{display:none}
 .section-count{margin-top:12px;color:var(--text-muted)}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .filters input[type=search],.filters .check{grid-column:1/-1}

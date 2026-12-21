@@ -144,6 +144,9 @@ def prep(text):
     return text.lower().replace("’", "'")
 
 
+WORLD = "monde"
+
+
 class Gates:
     """Trois portes : pas de spam, de la musique, de l'Afrique (sauf pour les médias africains)."""
 
@@ -156,6 +159,10 @@ class Gates:
         self.artists = term_regex(f.get("african_artists", []))
         self.african_publishers = term_regex(f.get("african_publishers", []))
         self.blocked = [re.compile(p, re.I) for p in f.get("blocked_title_patterns", [])]
+        world = f.get("world", {})
+        self.w_south, self.w_actors, self.w_stakes, self.w_excluded = (
+            term_regex(world.get(k, [])) for k in ("south", "actors", "stakes", "excluded")
+        )
         self.min_title = f.get("min_title_chars", 15)
         self.weak_alone = f.get("weak_keywords_alone", False)
         self.rejected = []  # (raison, source, titre) pour régler les filtres
@@ -163,7 +170,7 @@ class Gates:
 
     def reject(self, reason, source, title):
         self.counts[reason] = self.counts.get(reason, 0) + 1
-        if len(self.rejected) < 400:
+        if len(self.rejected) < 1500:
             self.rejected.append({"reason": reason, "source": source, "title": title[:140]})
         return reason
 
@@ -191,16 +198,21 @@ class Gates:
             return True
         return bool(self.artists and self.artists.search(text))
 
-    def check(self, title, summary, url, source, needs_music, africa_exempt):
-        """Renvoie None si l'article passe, sinon la raison du rejet."""
+    def world_ok(self, title):
+        """Décision mondiale sur l'argent ou les droits (règle « Monde » de sources.yml)."""
+        has = lambda rx: bool(rx and rx.search(title))
+        return has(self.w_south) or (has(self.w_actors) and has(self.w_stakes) and not has(self.w_excluded))
+
+    def check(self, title, summary, url, source, needs_music, africa_exempt, world=False):
+        """Renvoie None si l'article passe, WORLD s'il passe par la règle « Monde », sinon la raison du rejet."""
         if self.is_junk(title, url):
             return self.reject("spam", source, title)
         text = prep(title + " " + summary)
         if needs_music and not self.music_ok(prep(title), text):
-            return self.reject("pas musique", source, title)
+            return WORLD if world and self.world_ok(prep(title)) else self.reject("pas musique", source, title)
         publisher_ok = bool(self.african_publishers and self.african_publishers.search(prep(source)))
         if not (africa_exempt or publisher_ok) and not self.africa_ok(text):
-            return self.reject("pas Afrique", source, title)
+            return WORLD if world and self.world_ok(prep(title)) else self.reject("pas Afrique", source, title)
         return None
 
 
@@ -277,7 +289,8 @@ def make_article(entry, job, now, max_age, gates, categories, verify_publishers)
 
     # Un agrégateur (Google, Bing) renvoie n'importe quoi : musique et Afrique obligatoires.
     needs_music = bool(job["keywords"] or job["aggregator"])
-    if gates.check(title, summary, link, source_name, needs_music, bool(job.get("africa"))):
+    verdict = gates.check(title, summary, link, source_name, needs_music, bool(job.get("africa")), bool(job.get("world")))
+    if verdict not in (None, WORLD):
         return None
     haystack = prep(title + " " + summary)
 
@@ -286,6 +299,8 @@ def make_article(entry, job, now, max_age, gates, categories, verify_publishers)
         if any(w in haystack for w in words):
             category = cat
             break
+    if verdict == WORLD:
+        category = WORLD
 
     return {
         "id": hashlib.sha1(normalize_url(link).encode()).hexdigest()[:16],
@@ -404,7 +419,8 @@ def keep_existing(a, sources_by_id, gates):
     src = sources_by_id.get(a["source_id"])
     needs_music = src["keywords"] if src else True  # source inconnue = éditeur vu via Google ou Bing
     africa_exempt = bool(src and src.get("africa"))
-    return gates.check(a["title"], a.get("summary", ""), a["url"], a["source"], needs_music, africa_exempt) is None
+    world = bool(src and src.get("world"))
+    return gates.check(a["title"], a.get("summary", ""), a["url"], a["source"], needs_music, africa_exempt, world) in (None, WORLD)
 
 
 def load_json(path, default):

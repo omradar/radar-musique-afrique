@@ -515,7 +515,7 @@ def main():
     print(f"Édition du {date_str} (Paris : {now_paris:%a %d/%m %H:%M})")
 
     data = load_json(DATA_DIR / "articles.json", {"articles": []})
-    candidates = pick_articles(data["articles"], datetime.now(timezone.utc))
+    candidates = pick_articles([a for a in data["articles"] if a["category"] != "monde"], datetime.now(timezone.utc))
     if not candidates:
         sys.exit("Aucun article sur les 7 derniers jours, newsletter non générée.")
     items = finalize(enrich(candidates, fetch=not args.no_fetch))

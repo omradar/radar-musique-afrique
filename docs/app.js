@@ -22,7 +22,7 @@ const I18N = {
     langs: { fr: "Français", en: "English", pt: "Português", sw: "Kiswahili" },
     periods: { 7: "7 derniers jours", 30: "30 derniers jours", 90: "90 derniers jours" },
     hide: "Masquer les non confirmés",
-    categories: { business: "Business", streaming: "Streaming", droits: "Droits d'auteur", live: "Live et festivals", actus: "Actus" },
+    categories: { business: "Business", streaming: "Streaming", droits: "Droits d'auteur", live: "Live et festivals", actus: "Actus", monde: "Monde" },
     primary: "Source primaire",
     unconfirmed: "Non confirmé : source à recouper",
     unconfirmedShort: "Non confirmé",
@@ -32,6 +32,7 @@ const I18N = {
     more: "Voir plus",
     updated: "Dernière mise à jour",
     never: "Pas encore de données : le premier passage du collecteur n'a pas eu lieu.",
+    worldIntro: "Décisions mondiales sur l’argent et les droits de la musique. La question à se poser : qu’est-ce que ça change pour un artiste, un label ou un éditeur africain ?",
     noNewsletters: "Aucune newsletter publiée pour le moment.",
     readNl: "Lire",
     srcIntro: "État de chaque source au dernier passage. Le premier chiffre est le nombre d'articles gardés, le second le nombre d'articles lus dans le flux (le reste est écarté : hors sujet, sans date ou trop ancien).",
@@ -62,7 +63,7 @@ const I18N = {
     langs: { fr: "Français", en: "English", pt: "Português", sw: "Kiswahili" },
     periods: { 7: "Last 7 days", 30: "Last 30 days", 90: "Last 90 days" },
     hide: "Hide unconfirmed",
-    categories: { business: "Business", streaming: "Streaming", droits: "Rights", live: "Live and festivals", actus: "News" },
+    categories: { business: "Business", streaming: "Streaming", droits: "Rights", live: "Live and festivals", actus: "News", monde: "World" },
     primary: "Primary source",
     unconfirmed: "Unconfirmed: source to cross-check",
     unconfirmedShort: "Unconfirmed",
@@ -72,6 +73,7 @@ const I18N = {
     more: "Show more",
     updated: "Last update",
     never: "No data yet: the collector has not run for the first time.",
+    worldIntro: "Global decisions on music money and rights. The question to ask: what does it change for an African artist, label or publisher?",
     noNewsletters: "No newsletter published yet.",
     readNl: "Read",
     srcIntro: "Status of each source at the last run. The first number is the articles kept, the second the articles read from the feed (the rest is dropped: off topic, undated or too old).",
@@ -84,7 +86,7 @@ const I18N = {
 };
 
 // Ordre des rubriques : le business d'abord, c'est l'angle d'AMR
-const CATS = ["business", "streaming", "droits", "live", "actus"];
+const CATS = ["business", "streaming", "droits", "live", "actus", "monde"];
 const PAGE = 40;
 const FRESH_MS = 6 * 36e5;
 
@@ -223,7 +225,7 @@ function sameStory(a, b) {
 // « Vu ailleurs » : 6 articles récents dans la langue choisie, jamais non confirmés,
 // business, streaming et droits d'abord, un seul article par sujet, deux par source au plus
 function pickSeen() {
-  const pool = state.articles.filter((a) => a.lang === state.lang && a.status !== "unconfirmed" && !TUTO.test(a.title) && Date.now() - ts(a) < 7 * 864e5);
+  const pool = state.articles.filter((a) => a.lang === state.lang && a.category !== "monde" && a.status !== "unconfirmed" && !TUTO.test(a.title) && Date.now() - ts(a) < 7 * 864e5);
   const score = (a) => (["business", "streaming", "droits"].includes(a.category) ? 2 : a.category === "live" ? 1 : 0) + (a.tier === 1 || a.kind === "primary" ? 1 : 0) + (a.status === "confirmed" ? 1 : 0) + (MUSIC.test(a.title) ? 2 : 0);
   const out = [], bySource = {};
   for (const a of pool.sort((x, y) => score(y) - score(x) || byRecent(x, y))) {
@@ -398,6 +400,7 @@ function applyView() {
   if (v !== "home") {
     $("section-title").textContent = isCat ? L.categories[v] : L.nav[v];
     $("section-count").textContent = "";
+    $("section-intro").textContent = v === "monde" ? L.worldIntro : "";
   }
   document.title = v === "home" ? L.title : `${$("section-title").textContent} · ${L.title}`;
 }
