@@ -5,16 +5,15 @@ const I18N = {
     title: "Africa Music Radar",
     tagline: "Actus, business et industrie de la musique africaine. Mise à jour toutes les 6 heures.",
     skip: "Aller au contenu",
-    nav: { home: "À la une", newsletters: "Newsletters", sources: "Sources" },
-    hero: "À la une",
-    fil: "Le fil",
-    all: "Tout le fil",
-    seeAll: "Tout voir",
-    section: "Rubrique",
-    nlKicker: "La newsletter · chaque vendredi",
-    nlRead: "Lire l'édition",
+    nav: { home: "À la une", veille: "Veille", newsletters: "Newsletters", sources: "Sources" },
+    covers: "Les dernières couvertures",
+    seen: "Vu ailleurs",
+    seenIntro: "Les articles d’autres médias repérés par notre veille. Chaque lien mène au site d’origine.",
+    seenAll: "Voir toute la veille",
+    source: "Source : ",
+    nlBand: "Le business de la musique africaine, chaque semaine",
+    nlRead: "Lire la dernière édition",
     fresh: "Nouveau",
-    ticker: "Dernières 6 h",
     search: "Rechercher un titre, un artiste, une source...",
     allCategories: "Toutes les catégories",
     allLangs: "Toutes les langues",
@@ -46,16 +45,15 @@ const I18N = {
     title: "Africa Music Radar",
     tagline: "News, business and industry of African music. Updated every 6 hours.",
     skip: "Skip to content",
-    nav: { home: "Top stories", newsletters: "Newsletters", sources: "Sources" },
-    hero: "Top stories",
-    fil: "The feed",
-    all: "Full feed",
-    seeAll: "See all",
-    section: "Section",
-    nlKicker: "The newsletter · every Friday",
-    nlRead: "Read the issue",
+    nav: { home: "Top stories", veille: "News watch", newsletters: "Newsletters", sources: "Sources" },
+    covers: "Latest covers",
+    seen: "Seen elsewhere",
+    seenIntro: "Stories from other media picked up by our news watch. Every link goes to the original site.",
+    seenAll: "See the full news watch",
+    source: "Source: ",
+    nlBand: "The business of African music, every week",
+    nlRead: "Read the latest issue",
     fresh: "New",
-    ticker: "Last 6 h",
     search: "Search a title, an artist, a source...",
     allCategories: "All categories",
     allLangs: "All languages",
@@ -90,7 +88,7 @@ const CATS = ["business", "streaming", "droits", "live", "actus"];
 const PAGE = 40;
 const FRESH_MS = 6 * 36e5;
 
-const state = { lang: "fr", view: "home", shown: PAGE, articles: [], updated: null, newsletters: [], health: [] };
+const state = { lang: "fr", view: "home", shown: PAGE, articles: [], updated: null, newsletters: [], health: [], editorial: null };
 const $ = (id) => document.getElementById(id);
 const t = () => I18N[state.lang];
 
@@ -161,85 +159,95 @@ function freshTag() {
   return el("span", { cls: "fresh" }, [dot, el("span", { text: t().fresh })]);
 }
 
-function kicker(a) {
-  return el("p", { cls: "kicker" }, [
-    isFresh(a) ? freshTag() : null,
-    el("span", { text: t().categories[a.category] || a.category }),
-  ]);
-}
-
-function shortMeta(a) {
-  return el("div", { cls: "meta" }, [
-    el("span", { cls: "src", text: a.source }),
-    el("span", { text: fmtAgo(a.published) }),
-    a.status === "unconfirmed" ? el("span", { cls: "badge warn", text: t().unconfirmedShort }) : null,
-  ]);
-}
-
 function headline(tag, a) {
   return el(tag, { cls: "hl" }, [el("a", { text: a.title, href: a.url })]);
 }
 
-/* ---------- Accueil : une, secondaires, fil numéroté, rails ---------- */
+/* ---------- Accueil : contenus AMR, newsletter, veille ---------- */
 
-// Choix de la une : article recoupé ou source primaire, avec chapô, des dernières 48 h,
-// en privilégiant les rubriques business, streaming et droits
-function pickLead(pool) {
-  const recent = pool.filter((a) => Date.now() - ts(a) < 2 * 864e5 && a.status !== "unconfirmed" && a.summary);
-  const score = (a) => (a.kind === "primary" ? 2 : 0) + (["business", "streaming", "droits"].includes(a.category) ? 2 : 0) + (a.tier === 1 ? 1 : 0);
-  const ranked = (recent.length ? recent : pool).slice().sort((x, y) => score(y) - score(x) || byRecent(x, y));
-  return ranked[0];
+const FAMILIES = ["analyse", "argent", "voix"];
+const loc = (v) => (v && (v[state.lang] || v.fr)) || "";
+const family = (c) => "f-" + (FAMILIES.includes(c.family) ? c.family : "analyse");
+
+function sourceLine(src) {
+  if (!src || !src.name) return null;
+  return el("p", { cls: "source" }, [document.createTextNode(t().source), src.url ? el("a", { text: src.name, href: src.url }) : document.createTextNode(src.name)]);
+}
+
+function renderLead(c) {
+  const root = $("lead");
+  root.hidden = !c;
+  if (!c) return;
+  const title = el("h1", {}, [document.createTextNode(loc(c.title) + " "), loc(c.mark) ? el("span", { cls: "mark", text: loc(c.mark) }) : null]);
+  const text = el("div", { cls: "lead-text" }, [
+    el("p", { cls: "rubric", text: loc(c.rubric) }),
+    title,
+    el("div", { cls: "lead-foot" }, [el("p", { cls: "deck", text: loc(c.deck) }), sourceLine(c.source)]),
+  ]);
+  let photo = null;
+  if (c.photo) { photo = el("img"); photo.src = c.photo; photo.alt = loc(c.photo_alt); }
+  root.className = "lead " + family(c) + (photo ? " has-photo" : "");
+  root.replaceChildren(...[photo, text].filter(Boolean));
+}
+
+function cover(c) {
+  const fig = loc(c.figure);
+  return el("article", { cls: "cover-item" }, [
+    el("div", { cls: "cover " + family(c) }, [
+      el("p", { cls: "rubric", text: loc(c.rubric) }),
+      el("div", {}, [
+        el("h3", {}, [
+          loc(c.name) ? el("span", { cls: fig ? "name" : "name big", text: loc(c.name) }) : null,
+          fig ? el("span", { cls: "figure" + (fig.length > 6 ? " long" : ""), text: fig }) : null,
+        ]),
+        el("p", { text: loc(c.text) }),
+      ]),
+    ]),
+    sourceLine(c.source),
+  ]);
+}
+
+// Un titre qui parle clairement de musique passe devant
+const MUSIC = /musi|concert|festival|album|artist|label|royalt|stream|spotify|boomplay|audiomack|afrobeat|amapiano|burida|droits d.auteur|copyright|chant|song|singer|tour(n[ée]e)?\b/i;
+const TUTO = /^how to |\bmp3\b|step.by.step|télécharger|download/i;
+
+const words = (title) => new Set(title.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length > 3));
+
+// Deux titres qui partagent la moitié de leurs mots parlent du même sujet
+function sameStory(a, b) {
+  const x = words(a.title), y = words(b.title);
+  const common = [...x].filter((w) => y.has(w)).length;
+  return common >= Math.min(x.size, y.size) / 2;
+}
+
+// « Vu ailleurs » : 6 articles récents dans la langue choisie, jamais non confirmés,
+// business, streaming et droits d'abord, un seul article par sujet, deux par source au plus
+function pickSeen() {
+  const pool = state.articles.filter((a) => a.lang === state.lang && a.status !== "unconfirmed" && !TUTO.test(a.title) && Date.now() - ts(a) < 7 * 864e5);
+  const score = (a) => (["business", "streaming", "droits"].includes(a.category) ? 2 : a.category === "live" ? 1 : 0) + (a.tier === 1 || a.kind === "primary" ? 1 : 0) + (a.status === "confirmed" ? 1 : 0) + (MUSIC.test(a.title) ? 2 : 0);
+  const out = [], bySource = {};
+  for (const a of pool.sort((x, y) => score(y) - score(x) || byRecent(x, y))) {
+    if (out.length === 6) break;
+    if ((bySource[a.source] || 0) >= 2 || out.some((b) => sameStory(a, b))) continue;
+    bySource[a.source] = (bySource[a.source] || 0) + 1;
+    out.push(a);
+  }
+  return out.sort(byRecent);
 }
 
 function renderHome() {
   const L = t();
-  const pool = state.articles.slice().sort(byRecent);
-  const used = new Set();
-  const take = (list, n) => {
-    const out = [];
-    for (const a of list) { if (out.length >= n) break; if (!used.has(a.id)) { out.push(a); used.add(a.id); } }
-    return out;
-  };
+  const ed = state.editorial || {};
+  renderLead(ed.lead);
+  const covers = ed.covers || [];
+  $("covers-block").hidden = !covers.length;
+  $("covers-label").textContent = L.covers;
+  $("covers").replaceChildren(...covers.map(cover));
 
-  $("hero-label").textContent = L.hero;
-  $("fil-label").textContent = L.fil;
-  $("all-label").textContent = L.all;
-
-  const lead = pickLead(pool);
-  if (!lead) { $("lead").replaceChildren(el("p", { cls: "muted", text: L.never })); return; }
-  used.add(lead.id);
-  $("lead").replaceChildren(el("article", { cls: "lead" }, [
-    kicker(lead),
-    headline("h2", lead),
-    lead.summary ? el("p", { text: lead.summary }) : null,
-    shortMeta(lead),
-  ]));
-
-  // Deux secondaires, de rubriques différentes de la une si possible
-  const seconds = take(pool.filter((a) => a.status !== "unconfirmed" && a.category !== lead.category), 2);
-  $("seconds").replaceChildren(...seconds.map((a) => el("article", { cls: "second" }, [kicker(a), headline("h3", a), shortMeta(a)])));
-
-  // Le fil : les 6 plus récents
-  $("fil").replaceChildren(...take(pool, 6).map((a) => el("li", {}, [
-    el("div", {}, [headline("h3", a), shortMeta(a)]),
-  ])));
-
-  // Rails : 4 articles par rubrique
-  $("rails").replaceChildren(...CATS.map((cat) => {
-    const items = take(pool.filter((a) => a.category === cat), 4);
-    if (!items.length) return null;
-    return el("section", { cls: "rail" }, [
-      el("div", { cls: "rail-head" }, [
-        el("h2", { text: L.categories[cat] }),
-        el("a", { cls: "see-all", href: "#" + cat }, [document.createTextNode(L.seeAll + " "), el("span", { text: "→" })]),
-      ]),
-      el("div", { cls: "tiles" }, items.map((a) => el("article", { cls: "tile" }, [
-        el("p", { cls: "kicker" }, [isFresh(a) ? freshTag() : null, el("span", { text: a.lang.toUpperCase() })]),
-        headline("h3", a),
-        shortMeta(a),
-      ]))),
-    ]);
-  }).filter(Boolean));
+  $("seen-label").textContent = L.seen;
+  $("seen-intro").textContent = L.seenIntro;
+  $("seen-all").textContent = L.seenAll;
+  $("seen-list").replaceChildren(...pickSeen().map((a) => el("li", {}, [headline("h3", a), el("p", { cls: "muted", text: `${a.source}, ${fmtAgo(a.published)}` })])));
 
   // Bandeau newsletter : dernière édition dans la langue choisie
   const nl = state.newsletters.slice().sort((x, y) => y.date.localeCompare(x.date));
@@ -247,12 +255,12 @@ function renderHome() {
   const pick = nl.find((n) => n.date === lastDate && n.lang === state.lang) || nl[0];
   $("nl-band").hidden = !pick;
   if (pick) {
-    $("nl-band-kicker").textContent = L.nlKicker;
+    $("nl-band-label").textContent = L.nlBand;
     $("nl-band-title").textContent = pick.title;
-    $("nl-band-date").textContent = fmtDate(pick.date);
     const link = $("nl-band-link");
     link.textContent = L.nlRead;
     link.href = new URL(pick.html, location.href).href;
+    link.removeAttribute("target");
   }
 }
 
@@ -304,14 +312,6 @@ function renderFeed() {
   if (CATS.includes(state.view)) $("section-count").textContent = L.count(list.length);
 }
 
-/* ---------- Bandeau « Dernières 6 h » ---------- */
-
-function renderTicker() {
-  const latest = state.articles.filter(isFresh).sort(byRecent).slice(0, 6);
-  $("ticker").hidden = latest.length === 0;
-  $("ticker-list").replaceChildren(...latest.map((a) => el("li", {}, [el("a", { text: a.title, href: a.url })])));
-}
-
 /* ---------- Newsletters et sources ---------- */
 
 function renderNewsletters() {
@@ -356,12 +356,10 @@ function renderNav() {
     if (state.view === key) a.setAttribute("aria-current", "page");
     return a;
   };
-  const sep = el("span", { cls: "sep" });
-  sep.setAttribute("aria-hidden", "true");
   $("nav").replaceChildren(
     link("home", L.nav.home),
+    link("veille", L.nav.veille),
     ...CATS.map((c) => link(c, L.categories[c])),
-    sep,
     link("newsletters", L.nav.newsletters),
     link("sources", L.nav.sources),
   );
@@ -373,8 +371,6 @@ function applyLabels() {
   $("skip").textContent = L.skip;
   $("logo").replaceChildren(...wordmark(L.title));
   $("foot-logo").replaceChildren(...wordmark(L.title));
-  $("today").textContent = new Intl.DateTimeFormat(state.lang, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
-  $("ticker-label").textContent = L.ticker;
   $("footer").textContent = L.footer;
   $("f-search").placeholder = L.search;
   $("f-search").setAttribute("aria-label", L.search);
@@ -394,13 +390,12 @@ function applyView() {
   const v = state.view;
   const isCat = CATS.includes(v);
   $("home").hidden = v !== "home";
-  $("feed").hidden = !(v === "home" || isCat);
+  $("feed").hidden = !(v === "veille" || isCat);
   $("tab-newsletters").hidden = v !== "newsletters";
   $("tab-sources").hidden = v !== "sources";
   $("section-head").hidden = v === "home";
   $("f-category").hidden = isCat;
   if (v !== "home") {
-    $("section-kicker").textContent = isCat ? L.section : "Africa Music Radar";
     $("section-title").textContent = isCat ? L.categories[v] : L.nav[v];
     $("section-count").textContent = "";
   }
@@ -411,7 +406,6 @@ function renderAll() {
   applyLabels();
   renderNav();
   applyView();
-  renderTicker();
   if (state.view === "home") renderHome();
   renderFeed();
   renderNewsletters();
@@ -420,19 +414,20 @@ function renderAll() {
 
 function viewFromHash() {
   const h = location.hash.replace("#", "");
-  return CATS.includes(h) || h === "newsletters" || h === "sources" ? h : "home";
+  return CATS.includes(h) || h === "veille" || h === "newsletters" || h === "sources" ? h : "home";
 }
 
 async function init() {
   try { const saved = localStorage.getItem("lang"); if (saved === "fr" || saved === "en") state.lang = saved; else if (navigator.language.startsWith("en")) state.lang = "en"; } catch (e) {}
   state.view = viewFromHash();
-  const [articles, newsletters, health] = await Promise.all([
+  const [articles, newsletters, health, editorial] = await Promise.all([
     loadJson("data/articles.json", { updated: null, articles: [] }),
     loadJson("data/newsletters.json", { items: [] }),
     loadJson("data/health.json", { sources: [] }),
+    loadJson("editorial/covers.json", null),
   ]);
   state.articles = articles.articles; state.updated = articles.updated;
-  state.newsletters = newsletters.items; state.health = health.sources;
+  state.newsletters = newsletters.items; state.health = health.sources; state.editorial = editorial;
 
   document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
     state.lang = b.dataset.lang;

@@ -24,6 +24,7 @@ Site de veille sur la musique africaine et son industrie (business, streaming, l
 | Consignes éditoriales de la newsletter (ton, structure, règles de rigueur) | `config/newsletter_brief.md` |
 | Générateur de newsletter | `scripts/newsletter.py` |
 | Site | `docs/index.html`, `docs/app.js`, `docs/style.css` |
+| Une et couvertures de l'accueil (choisies à la main) | `docs/editorial/covers.json` |
 | Automatisations | `.github/workflows/` |
 
 ### Règles issues du document de Kalz

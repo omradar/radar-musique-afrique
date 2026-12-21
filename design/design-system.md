@@ -1,5 +1,7 @@
 # Africa Music Radar : direction visuelle et design system
 
+> **Mise à jour du 22 déc. 2026, prioritaire sur la suite du document.** Fond de page blanc ; le papier, l'ambre et le rouge sont réservés aux couvertures (analyse, argent, voix). Newsreader et Public Sans seulement, plus de police mono, de capsules ni de petites capitales. Mode clair uniquement. L'accueil montre d'abord les contenus AMR, choisis à la main dans `docs/editorial/covers.json`, puis la newsletter, puis « Vu ailleurs » (veille automatique). Le fil complet est sur la page `#veille`.
+
 ## 1. Direction
 
 **Idée centrale** : un radar de presse. Le site capte, trie et affiche ce qui bouge dans la musique africaine, toutes les 6 heures. L'identité doit ressembler à un média fiable et vivant, pas à un agrégateur automatique.

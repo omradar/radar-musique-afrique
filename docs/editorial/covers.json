@@ -1,0 +1,48 @@
+{
+  "_aide": "Contenus AMR mis en avant sur l'accueil. Choisis à la main, jamais par la veille automatique. family : analyse (papier), argent (ambre) ou voix (rouge). lead.photo est facultatif : mettre l'image dans docs/editorial/ et son chemin ici, ex. editorial/photo.jpg.",
+  "lead": {
+    "family": "analyse",
+    "rubric": { "fr": "Le Décodeur", "en": "The Decoder" },
+    "title": { "fr": "Comment rendre la musique camerounaise", "en": "What would make Cameroonian music" },
+    "mark": { "fr": "finançable ?", "en": "investable?" },
+    "deck": {
+      "fr": "Revenus réguliers, contrats documentés, gestion professionnelle : c’est ce que l’IFC, branche de la Banque mondiale dédiée au secteur privé, attend des entreprises musicales. Elle n’a pas annoncé de financement dédié à la musique à ce stade.",
+      "en": "Steady revenue, documented contracts, professional management: that is what the IFC, the World Bank Group’s private sector arm, expects from music companies. It has not announced a dedicated music financing facility at this stage."
+    },
+    "photo": "",
+    "photo_alt": { "fr": "", "en": "" },
+    "source": { "name": "Business in Cameroon, 18.12.2026", "url": "https://www.businessincameroon.com/culture/1812-17426-ifc-s-pierre-aime-on-turning-cameroon-s-musical-talent-into-investable-businesses" }
+  },
+  "covers": [
+    {
+      "family": "argent",
+      "rubric": { "fr": "Le Chèque", "en": "The Cheque" },
+      "figure": { "fr": "120 M$", "en": "$120M" },
+      "text": { "fr": "de revenus pour la musique enregistrée en Afrique subsaharienne en 2025", "en": "in recorded music revenues in Sub-Saharan Africa in 2025" },
+      "source": { "name": "IFPI", "url": "https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6-4-as-record-companies-drive-innovation/" }
+    },
+    {
+      "family": "voix",
+      "rubric": { "fr": "Insiders", "en": "Insiders" },
+      "name": { "fr": "Tobie van Zyl", "en": "Tobie van Zyl" },
+      "text": { "fr": "Cofondateur de Makerverse", "en": "Co-founder of Makerverse" },
+      "source": { "name": "Makerverse", "url": "https://www.makerverse.xyz" }
+    },
+    {
+      "family": "analyse",
+      "rubric": { "fr": "Archives", "en": "Archives" },
+      "name": { "fr": "Zaïre 74", "en": "Zaire 74" },
+      "figure": { "fr": "43 ans", "en": "43 years" },
+      "text": { "fr": "avant la sortie de l’album des artistes africains", "en": "before the African artists’ album came out" },
+      "source": { "name": "Pan African Music", "url": "https://pan-african-music.com/en/zaire-74/" }
+    },
+    {
+      "family": "analyse",
+      "rubric": { "fr": "Sur le terrain", "en": "On the Ground" },
+      "name": { "fr": "Asake", "en": "Asake" },
+      "figure": { "fr": "3 formats", "en": "3 formats" },
+      "text": { "fr": "pour faire d’un concert un actif économique", "en": "to turn a concert into an economic asset" },
+      "source": { "name": "Music In Africa", "url": "https://musicinafrica.net/magazine/nigeria-asake-releases-documentary-on-historic-london-o2-arena-concert/" }
+    }
+  ]
+}
