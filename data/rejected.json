@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T12:48:47.036285+00:00",
+ "updated": "2026-12-25T22:17:12.006520+00:00",
  "counts": {
-  "pas Afrique": 124,
-  "pas musique": 1134,
-  "spam": 39
+  "pas Afrique": 125,
+  "pas musique": 1118,
+  "spam": 45
  },
  "sample": [
   {
@@ -53,6 +53,16 @@
   },
   {
    "reason": "pas musique",
+   "source": "allAfrica (EN)",
+   "title": "Uganda: What Caused the Chaos At Chameleone Burial?"
+  },
+  {
+   "reason": "pas musique",
+   "source": "allAfrica (EN)",
+   "title": "Africa: All of Africa Today - December 7, 2026"
+  },
+  {
+   "reason": "pas musique",
    "source": "allAfrica (FR)",
    "title": "Sénégal: Tivaouane - Le Fdcuic donne un coup de fouet à la carrière de l'artiste AyeFba"
   },
@@ -73,118 +83,28 @@
   },
   {
    "reason": "pas musique",
-   "source": "allAfrica (FR)",
-   "title": "Madagascar: « La Plus Belle Voix de Madagascar » - Un engouement grandissant pour la langue chinoise"
-  },
-  {
-   "reason": "pas musique",
-   "source": "allAfrica (EN)",
-   "title": "Uganda: What Caused the Chaos At Chameleone Burial?"
-  },
-  {
-   "reason": "pas musique",
-   "source": "allAfrica (EN)",
-   "title": "Africa: All of Africa Today - December 7, 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "BVMAC : la SEMC va diviser le nominal de ses actions par 16"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Côte d’Ivoire : Bloomfield confirme la note AA- de NSIA Banque"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "GIC Rating dévoile ses toutes premières notes à l’Etat du Cameroun"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Arnaque sur Mobile Money : « Votre compte va être bloqué » / l’appel qui réclame un code"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Maroc : 137 709 bénéficiaires de l’aide directe au logement"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "AES : Tiani prend la présidence, la banque confédérale (BCID-AES) reste à opérationnaliser"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Maroc : pêche côtière, les volumes bondissent de 32 % mais la valeur de 12 %"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Les 100 deals qui ont transformé l’Afrique en 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "L’éditorial de Bassirou SARR, Ministre sénégalais chargé du Budget"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Sénégal : digitalisation et réforme fiscale au cœur de la transformation économique"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Pools bancaires locaux : l’Afrique francophone peut financer ses grands projets, à condition que ses entreprises se rendent finançables"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "BAD : Sidi Ould Tah veut réformer avec zéro perte d’emplois"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Sénégal : après le FMI et la Banque mondiale, la BAD fait pleuvoir 300 millions d’euros"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Financial Afrik",
-   "title": "Hommage à André Soumah, le maître de la tiers détention"
+   "source": "BusinessDay Nigeria",
+   "title": "Calabar rice stampede: Police grill senator as 19 feared dead"
   },
   {
    "reason": "pas musique",
    "source": "BusinessDay Nigeria",
-   "title": "Army denies troops shot female passenger dead in Osun"
+   "title": "Tinubu mourns victims of Calabar stampede as palliatives distribution turns deadly"
   },
   {
    "reason": "pas musique",
    "source": "BusinessDay Nigeria",
-   "title": "Atiku’s 2027 candidacy not decided by ADC leadership ruling, Appeal Court clarifies"
+   "title": "Security operatives repel Christmas eve attack in Plateau, Mutfwang says"
   },
   {
    "reason": "pas musique",
    "source": "BusinessDay Nigeria",
-   "title": "ADC faction extends Nafiu Bala’s tenure as acting chairman by 12 months"
+   "title": "Oladoyin Suzan: Building a new standard for contemporary interior design through IIVOV Design"
   },
   {
    "reason": "pas musique",
    "source": "BusinessDay Nigeria",
-   "title": "Digital healthcare in Nigeria: Licensing, data protection and legal risks for e-pharmacies, telemedicine providers and healthtech companies"
-  },
-  {
-   "reason": "pas musique",
-   "source": "BusinessDay Nigeria",
-   "title": "Soibi Ovia to succeed Alex-Adedipe as DOA managing partner"
+   "title": "Eleven Abuja infrastructure projects set for commissioning from December 29"
   },
   {
    "reason": "pas Afrique",
@@ -368,6 +288,81 @@
   },
   {
    "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Mozambique : Ethiopian Airlines confirme la prise en main de la gestion de LAM"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Maroc : OCP boucle une nouvelle émission obligataire hybride de 5 milliards de dirhams"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Sénégal : 44,04 milliards FCFA retenus sur les 80 milliards recherchés"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Maroc : 10,6 milliards de dirhams pour revaloriser les retraites en 2027"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Digitalisation des recettes publiques et financement des infrastructures dans l’UEMOA : les leçons opérationnelles du modèle LONASE pour le "
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Gabon : le barrage de Kinguélé Aval, un investissement de 118 milliards FCFA inauguré"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "FAGACE : GCR relève la note à AA+, le capital reste sous surveillance"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Centrafrique : 500 milliards FCFA d’or déclaré, mais une économie sous pression"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Burkina Faso : la bataille à 200 milliards de FCFA du capitaine IB"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Rwanda : Kigali tente de faire échec à l’arbitrage du négociant en or Alain Goetz"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "BVMAC : la SEMC va diviser le nominal de ses actions par 16"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Côte d’Ivoire : Bloomfield confirme la note AA- de NSIA Banque"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "GIC Rating dévoile ses toutes premières notes à l’Etat du Cameroun"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Financial Afrik",
+   "title": "Arnaque sur Mobile Money : « Votre compte va être bloqué » / l’appel qui réclame un code"
+  },
+  {
+   "reason": "pas musique",
    "source": "TechCrunch",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
   },
@@ -469,6 +464,41 @@
   {
    "reason": "pas musique",
    "source": "Variety",
+   "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
+   "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Variety",
    "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes"
   },
   {
@@ -479,42 +509,7 @@
   {
    "reason": "pas musique",
    "source": "Variety",
-   "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
    "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
-   "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
-   "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Variety",
-   "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
-   "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
-   "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Variety",
-   "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal"
   },
   {
    "reason": "pas musique",
@@ -634,6 +629,11 @@
   {
    "reason": "pas musique",
    "source": "Telecom Review Africa",
+   "title": "Khaled ElKhouly Expected to Lead etisalat Egypt"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Telecom Review Africa",
    "title": "Digital Inclusion as a Business Imperative: Connecting the Next Billion Users Profitably"
   },
   {
@@ -678,8 +678,73 @@
   },
   {
    "reason": "pas musique",
-   "source": "Telecom Review Africa",
-   "title": "Safaricom Ethiopia and Wingu Africa Join Forces to Expand Local Cloud Services"
+   "source": "Le Soleil",
+   "title": "Escroquerie en ligne : plus de 6 millions de FCFA soutirés à 11 victimes"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Centenaire du Dahiratoul Kiraam : La « hadara malikite » prépare la conférence nationale du 2 janvier 2027"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Cinquantenaire de la région de Louga : le comité d’organisation tire un bilan satisfaisant"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Nécrologie: Le Khalife général de Loboudou, Cheikhna Cheikh Ahmadou Ndiaye rappelé à Dieu à l’âge de 99 ans"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Affaire Mbayang Diop : Horizon Sans Frontières lance une mobilisation de 72 heures pour une grâce royale"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Niakhène : Chute mortelle d’un ouvrier maçon"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Commune Gueule Tapée-Fass-Colobane : Le Boulevard de la Gueule Tapée rebaptisé Mame EL Hadj Abdoul SY Dabaakh"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Noël à Kolda : entre ferveur religieuse et appel au sursaut citoyen"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "SOCIETE : Ces faits qui ont marqué l’année 2026"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Natation : le médaillé olympique français Yohann Ndoye Brouard encadre 20 jeunes nageurs sénégalais"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Mali : Le savoir-faire malien à la conquête du marché sénégalais"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Louga : Les travaux du camp pénal lancés"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Coopération sénégalo-syrienne : Damas prend le pouls de la Foire de Dakar"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Soleil",
+   "title": "Special olympics : plus de 200 athlètes attendus les 26 et 27 décembre 2026 au Camp Leclerc"
   },
   {
    "reason": "pas musique",
@@ -728,108 +793,103 @@
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Coachs africains : le Sénégal en tête des nations exportatrices"
+   "source": "SenTV",
+   "title": "Trafic de marchandises au large de Dakar : la Marine nationale intercepte une pirogue chargée de 350 cartons de poulet"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Murs fissurés, effectifs pléthoriques..: À Richard-Toll, le Cem n°2 présente un tableau peu flatteur"
+   "source": "SenTV",
+   "title": "Arnaque aux fausses ventes sur les réseaux sociaux : 11 victimes recensées et plus de 6 millions FCFA envolés"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "TER : une personne heurtée par un train entre Dalifort et Baux Maraîchers"
+   "source": "SenTV",
+   "title": "Tambacounda : une promesse de départ pour l’Espagne vire à une affaire d’escroquerie de 8,2 millions FCFA"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Arachide : Les producteurs de Ndiébel dénoncent le diktat des points de collecte illicites"
+   "source": "SenTV",
+   "title": "Nécrologie : Bassirou Diomaye Faye rend hommage au Khalife général de Louboudou"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Politique: Ces dix personnalités qui ont marqué l’année 2026"
+   "source": "SenTV",
+   "title": "Kaolack : le journaliste Elimane Fall s’éteint après une longue maladie"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Mbacké: la première pierre du nouveau palais de justice posée"
+   "source": "SenTV",
+   "title": "RDC : Kinshasa endeuillée par des pluies torrentielles, le bilan provisoire dépasse les 100 morts"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Employabilité et Insertion professionnelle des jeunes : Le PF2E de Kaolack mise sur la formation duale"
+   "source": "SenTV",
+   "title": "Nouveau Code des impôts : plateformes numériques, chauffeurs VTC et livreurs soumis à de nouvelles taxes au Sénégal"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Kaolack: Plus de 100 personnes formées aux métiers de l’élevage"
+   "source": "SenTV",
+   "title": "Débat sur la corruption : Alioune Tine met en garde contre une justice à géométrie variable"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Diplomatie: Emmanuelle Blatmann présente ses lettres de créance au président de la République Bassirou Diomaye Faye"
+   "source": "SenTV",
+   "title": "Cambriolage à Nord Foire : deux suspects arrêtés avec des objets volés, plusieurs complices recherchés"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "FIDAK : entre les stands, les élèves à l’école du terrain"
+   "source": "SenTV",
+   "title": "2,2 milliards du FMI, un répit après 3 années de parenthèse stérile : repenser l’État et la performance publique, la méritocratie et la rigu"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Kaolack : Des producteurs de la zone centre réclament le retour du Proval-CV"
+   "source": "Seneplus",
+   "title": "Mbayang Diop, Horizon Sans Frontières lance une mobilisation de 72 heures pour obtenir sa grâce"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "« Combat royal » : bains, amulettes, aumônes… : Sa Thiès-Siteu, la bataille mystique avant le 3 janvier"
+   "source": "Seneplus",
+   "title": "Noël, une facture salée pour le Sénégal et ses voisins"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Noël à Saint-Louis : l’Église appelle à faire vivre l’espérance et la paix"
+   "source": "Seneplus",
+   "title": "Sonko, l’homme que l’ancien logiciel politique ne sait pas lire"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Droits de l’enfant et sécurité de proximité : 1 156 acteurs formés par l’Asp et l’Unicef dans 12 départements"
+   "source": "Seneplus",
+   "title": "Sud Fm Direct Sud GéoPlus du 24 décembre 2026"
   },
   {
    "reason": "pas musique",
-   "source": "Le Soleil",
-   "title": "Accès aux soins : l’application SantéMap rapproche les usagers des structures de santé"
+   "source": "Seneplus",
+   "title": "Jérusalem, un journaliste au cœur des fractures"
   },
   {
    "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "L'AI Film Festival Africa confrontera plus de 1500 courts métrages générés par IA"
+   "source": "Seneplus",
+   "title": "Le prêt refusé en neuf secondes"
   },
   {
    "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro"
+   "source": "Seneplus",
+   "title": "L'Afrique au cœur de l'Église mondiale"
   },
   {
    "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "Google lance les « Minis » Gemini pour automatiser des tâches dans Workspace"
+   "source": "Seneplus",
+   "title": "Le vivre-ensemble sénégalais, au-delà des salutations de circonstance"
   },
   {
    "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "Moniepoint ouvre un bureau régional à Kano et un centre d'expérience à Kaduna"
+   "source": "Seneplus",
+   "title": "Noël, une fête chrétienne qui n'a jamais été tranquille"
   },
   {
    "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "Qualcomm clôture son programme Make in Africa 2026 et ouvre l'édition 2027"
-  },
-  {
-   "reason": "pas musique",
-   "source": "We Are Tech Africa",
-   "title": "YouTube exclut les titres 100 % générés par IA des revenus d'abonnement"
+   "source": "Seneplus",
+   "title": "Migration irrégulière : « 200 morts. Et alors ? », le cri d'alarme de Sobel Aziz Ngom"
   },
   {
    "reason": "pas musique",
@@ -880,146 +940,6 @@
    "reason": "pas musique",
    "source": "Xalima",
    "title": "OFNAC : Ousmane Sonko dénonce une « enquête mort-née » et recentre le débat sur le FMI"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Débat sur la corruption : Alioune Tine met en garde contre une justice à géométrie variable"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Cambriolage à Nord Foire : deux suspects arrêtés avec des objets volés, plusieurs complices recherchés"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "2,2 milliards du FMI, un répit après 3 années de parenthèse stérile : repenser l’État et la performance publique, la méritocratie et la rigu"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Marché financier de l’UEMOA : le Sénégal mobilise 44 milliards FCFA malgré un important rejet des offres"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Arnaque aux fausses commandes sur les réseaux sociaux : la DSC démantèle une escroquerie présumée de plus de 6 millions FCFA"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Diamaguène : une patrouille de police surprend un surveillant et deux élèves en pleine consommation de haschich"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Noël 2026 : Bassirou Diomaye Faye adresse un message de paix et de fraternité à la communauté chrétienne"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "OFNAC et affaire des 200 millions FCFA : Cheikh Oumar Diagne détourne le débat vers les zones d’ombre du rapport ITIE 2025"
-  },
-  {
-   "reason": "pas musique",
-   "source": "SenTV",
-   "title": "Touba : Ablaye Sow retrouvé égorgé, sa moto Jakarta et son iPhone disparaissent après le drame"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Migration irrégulière : « 200 morts. Et alors ? », le cri d'alarme de Sobel Aziz Ngom"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Une grande Dame à la tête de l’ONU"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Abass Ndao, Guy Marius Sagna interpelle le gouvernement sur la nomination du nouveau directeur"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Sénégal-FMI, soixante ans de rendez-vous, de dépendance et de défiance"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Arachide, à Ndiébel, les producteurs dénoncent des achats sous le prix officiel"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "Le devoir de dénonciation ne souffre pas l’acharnement"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "L’Assemblée nationale adopte deux lois sur la protection sociale et l’autonomisation des femmes"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "L’OFNAC : une autorité d’investigation, non une juridiction de jugement"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "L’État à l’épreuve de la dette"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Seneplus",
-   "title": "La hausse des prix du carburant jugée inévitable"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Gachagua Issues Fresh Warning to IEBC Over MIRU Systems Tender Ahead of January Talks"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "The State of Media 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Tribunal Clears US-Led Consortium for Ksh8.1 Trillion Mrima Hill Minerals Project"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Son Jailed in Christmas for Stealing Mother’s Cow Money"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Kodak is Bringing Back Microfilm Amid AI Boom"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "December Salary and How to Stretch It Through January"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Nzioka Waita Retains Lead as Machakos Governor Poll Records Changing Race Dynamics"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "Africa’s Investment Outlook Improves, But Risks Persist – Report"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Business Today Kenya",
-   "title": "IntaCel to Disrupt Kenya’s Telecoms Business"
   },
   {
    "reason": "pas musique",
@@ -1174,6 +1094,16 @@
   {
    "reason": "pas musique",
    "source": "RFI Afrique",
+   "title": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie"
+  },
+  {
+   "reason": "pas musique",
+   "source": "RFI Afrique",
+   "title": "Inondations meurtrières à Kinshasa: «La RDC est aussi un pays victime du changement climatique»"
+  },
+  {
+   "reason": "pas musique",
+   "source": "RFI Afrique",
    "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts"
   },
   {
@@ -1184,12 +1114,22 @@
   {
    "reason": "pas musique",
    "source": "RFI Afrique",
+   "title": "Côte d’Ivoire: les activités du PDCI-RDA provisoirement suspendues par la justice"
+  },
+  {
+   "reason": "pas musique",
+   "source": "RFI Afrique",
    "title": "L'Italie craint une augmentation de la pression migratoire depuis la Libye"
   },
   {
    "reason": "pas musique",
    "source": "RFI Afrique",
    "title": "Comores: la nouvelle loi sur l’entrée et le séjour des étrangers promulguée"
+  },
+  {
+   "reason": "pas musique",
+   "source": "RFI Afrique",
+   "title": "Rwanda: des zones humides urbaines rénovées pour limiter les inondations à Kigali"
   },
   {
    "reason": "pas musique",
@@ -1259,47 +1199,7 @@
   {
    "reason": "pas musique",
    "source": "RFI Afrique",
-   "title": "Sénégal: une enquête anti-corruption ouverte après des propos d'Ousmane Sonko"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Afrique du sud: à la Mercy House, maison chrétienne de Johannesburg, les réfugiés fêtent Noël"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
    "title": "Tunisie: des femmes diplômées en grève de la faim pour obtenir un emploi"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Tchad: arrestation du général Brahim Oki Dagache, haut responsable de la lutte antijihadiste"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Kenya: la suspension par la police des soirées chrétiennes «Pulpit Kwa Street» suscite l’incompréhension"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Ouganda: «Muhoozi Kainerugaba finit l'année avec une consécration officielle du parti au pouvoir»"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI Afrique",
-   "title": "Burundi: des experts de l’ONU se «préoccupent» de l’arrestation de réfugiés banyamulenge fuyant l’est de la RDC"
   },
   {
    "reason": "pas musique",
@@ -1352,6 +1252,36 @@
    "title": "Equatorial Guinea sex tape scandal: Why did Obiang free two high-profile prisoners?"
   },
   {
+   "reason": "pas Afrique",
+   "source": "Billboard",
+   "title": "Forever No. 1: Frankie Valli, ‘Grease’"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Billboard",
+   "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Billboard",
+   "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Billboard",
+   "title": "Was Mariah Carey’s 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Billboard",
+   "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Billboard",
+   "title": "Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free"
+  },
+  {
    "reason": "pas musique",
    "source": "Billboard",
    "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online"
@@ -1370,36 +1300,6 @@
    "reason": "pas Afrique",
    "source": "Billboard",
    "title": "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Billboard",
-   "title": "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Billboard",
-   "title": "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Billboard",
-   "title": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Billboard",
-   "title": "Tragedy Khadafi, New York Rap Architect, Dies at 55"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Billboard",
-   "title": "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Billboard",
-   "title": "‘One-Punch Man’ Vol. 38 Tops Billboard Japan Book Hot 100"
   },
   {
    "reason": "pas musique",
@@ -1518,188 +1418,213 @@
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Le Gamou de Taïba Niassène commémore la naissance de Baye Niass le 25 décembre"
+   "source": "We Are Tech Africa",
+   "title": "L'AI Film Festival Africa confrontera plus de 1500 courts métrages générés par IA"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "VTC au Sénégal : le projet prévoit une retenue de 1 % sur chaque course, sous réserve d’adoption"
+   "source": "We Are Tech Africa",
+   "title": "Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Waly Diouf Bodiang défie Abdourahmane Diouf : « le jour où l’OFNAC sera saisi de ton cas on verra bien si tu feras les plateaux pour servir "
+   "source": "We Are Tech Africa",
+   "title": "Google lance les « Minis » Gemini pour automatiser des tâches dans Workspace"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "À la COP31, l’agricultrice Joséphine Atangana a appelé à soutenir l’agroécologie"
+   "source": "We Are Tech Africa",
+   "title": "Moniepoint ouvre un bureau régional à Kano et un centre d'expérience à Kaduna"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Cheikh Ousmane Touré annonce son entrée en politique et dévoile le nom de son mouvement"
+   "source": "We Are Tech Africa",
+   "title": "Qualcomm clôture son programme Make in Africa 2026 et ouvre l'édition 2027"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Filière de la ferraille : Serigne Momar Sokhna interpelle Serigne Guèye Diop sur les difficultés du secteur"
+   "source": "We Are Tech Africa",
+   "title": "YouTube exclut les titres 100 % générés par IA des revenus d'abonnement"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "RDC : 115 morts, 12 disparus et un risque de choléra après les pluies à Kinshasa"
+   "source": "Business Today Kenya",
+   "title": "Ruto Pledges Youth ‘Guaranteed Access’ to State Contracts"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Saër Ndao appelle les Thiessois à discipliner l’occupation de l’espace public"
+   "source": "Business Today Kenya",
+   "title": "Ebola Deaths Near 7,000 as DRC Remains Epicentre of Outbreak"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Idrissa Seck convoque la presse le 29 décembre pour d’importantes annonces"
+   "source": "Business Today Kenya",
+   "title": "Standard Chartered halts Ksh773M pensioners’ costs case"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Nord Foire et avenue Cheikh-Anta-Diop : deux individus interpellés et déférés par le commissariat de la Médina pour association de malfaiteu"
+   "source": "Business Today Kenya",
+   "title": "Uchumi Plots Massive Comeback with 148 Outlets"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Tribunal de commerce de Dakar : Marega House Grou citée dans un référé"
+   "source": "Business Today Kenya",
+   "title": "Beverly Tracy: Young Lawyer Killed in Christmas Eve Attack on Family in Homa Bay"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Ces esclaves musulmans qui ont contribué à bâtir l’Amérique"
+   "source": "Business Today Kenya",
+   "title": "Gachagua Issues Fresh Warning to IEBC Over MIRU Systems Tender Ahead of January Talks"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Budget 2027 : 313,3 milliards de subventions en moins, décret mensuel sur les carburants"
+   "source": "Business Today Kenya",
+   "title": "The State of Media 2026"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "L’évêque de Ziguinchor annonce une messe pour la paix à Djifanghor"
+   "source": "Business Today Kenya",
+   "title": "Tribunal Clears US-Led Consortium for Ksh8.1 Trillion Mrima Hill Minerals Project"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Corruption des élites politiques : Alioune Tine appelle à la bonne foi des acteurs et à l’indépendance de la justice"
+   "source": "Seneweb",
+   "title": "Côte d’Ivoire : La réforme du Code électoral contestée par plusieurs partis de l’opposition"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Diomandé et Yamal : discussions, fous rires et détente devant Jake Paul – Cédric Doumbè (photos)"
+   "source": "Seneweb",
+   "title": "Direct Sorano : \"Gouddi Salatou Allah Naby\" - Hommage à Mohamed Abdallah Thiam \"Sopey Naby\" (PSL)"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Azoura Fall, influenceur proche de Pastef, s’est marié"
+   "source": "Seneweb",
+   "title": "Mercato : Moussa Niakhaté dans le viseur d’un club portugais"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Patrick Vieira pourrait miser sur Tidiam Gomis, auteur de 4 buts avec Leipzig"
+   "source": "Seneweb",
+   "title": "Lutte : Ama Dia bat Bou Siteu au terme d'un combat spectaculaire"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Couverture sanitaire : la Sen-CSU ambitionne sept fois plus de bénéficiaires en 2027"
+   "source": "Seneweb",
+   "title": "GAMADJI SARÉ : QUE RÉVÈLE LE BUDGET COMMUNAL 2027 ?"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Ussein : le SAES alerte sur 1,82 milliard FCFA de déficit prévisionnel en 2027"
+   "source": "Seneweb",
+   "title": "Keur Momar Sarr : Le khalife gènéral de Loboudou n'est plus"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Decroix ironise sur l’entourage d’Ousmane Sonko après sa sortie sur les 200 millions"
+   "source": "Seneweb",
+   "title": "Un ex-DG de Petrosen avertit : « La facture imposée par Diomaye et le FMI va grignoter entre 1 et 2 mois de salaire… »"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "À la foire FIDAK, les acheteurs hésitent, les exposants misent sur le numérique"
+   "source": "Seneweb",
+   "title": "Niger : le chef d’état-major de l’Armée nationale algérienne reçue par le président Tiani"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "ONU : Lana Nusseibeh présente sa vision face aux défis sécuritaires et humanitaires en Afrique"
+   "source": "Seneweb",
+   "title": "« Pourquoi nous avons tenu à saisir l’OFNAC…» : Cheikh Oumar Sy s'explique sur l'affaire des 200 millions qui fait grand bruit"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Pikine Nord : le maire Amadou Diarra propose de donner le nom de Mame Ndiaye Savon à une rue"
+   "source": "Seneweb",
+   "title": "Athlétisme : décès à 28 ans du sprinteur sud-africain Clarence Munyai"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Vinícius Jr profite des vacances de Noël pour dévoiler une nouvelle coupe de cheveux"
+   "source": "Seneweb",
+   "title": "Cuba : la Chine met en garde Washington contre toute intervention militaire"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Sortie de Sonko sur les 200 millions FCFA : Daouda Mine relève une erreur et pointe un défaut de saisine de la justice"
+   "source": "Seneweb",
+   "title": "Mbayang Diop condamnée à mort en Arabie saoudite : HSF lance une mobilisation de 72 heures pour solliciter une grâce royale"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Affaire des 200 millions : Samba Ndong dépose une plainte contre X et une dénonciation visant Sonko"
+   "source": "Seneweb",
+   "title": "Nigeria : mouvement de foule lors d'une distribution alimentaire, 19 morts"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "La Matinale Senego : Sonko transmet ses preuves, le FRAPP saisit l’OFNAC"
+   "source": "Seneweb",
+   "title": "Accord avec le FMI : le FDR dénonce une « victoire en trompe-l’œil » et exige des comptes au gouvernement"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "À Thiès, le monument de la Teranga s’élève à 25 mètres au cœur de la place de France"
+   "source": "Seneweb",
+   "title": "« Ça parle beaucoup, ça n’apporte jamais de preuves » : la charge d’Aminata Angélique Manga contre Ousmane Sonko"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Diplomatie : Diomaye Faye reçoit les ambassadeurs de cinq pays, dont Israël et l’Iran"
+   "source": "Seneweb",
+   "title": "« La dignité humaine est dans l’hospitalité » : la leçon de Souleymane Bachir Diagne à l’inauguration du Monument de la Téranga"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Ousmane Sonko adresse ses vœux de Noël à la communauté chrétienne"
+   "source": "Seneweb",
+   "title": "Après son divorce avec un ancien joueur NBA, la fille de Michael Jordan va se marier avec une femme"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Le Trésor sénégalais lève 44,043 milliards, soit 55 % de son objectif de 80 milliards"
+   "source": "Seneweb",
+   "title": "ONU : la nouvelle responsable par intérim Catherine Pollard s’engage à exercer ses fonctions dans l’impartialité et l’intégrité"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Abus sexuels sur deux sœurs de 4 et 8 ans à Guediawaye : les examens médicaux enfoncent leur voisin"
+   "source": "Seneweb",
+   "title": "Neige, vent et pluies torrentielles : le ciel se déchaîne sur les Américains à Noël"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Haschich à Diamaguène Sicap Mbao : un surveillant et deux élèves en garde à vue"
+   "source": "Seneweb",
+   "title": "Kaolack : décès du journaliste Elimane Fall, ancien chef du bureau régional du Soleil"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Santé : plus de 6 tonnes de faux médicaments partent en fumée à la SOCOCIM"
+   "source": "Seneweb",
+   "title": "Préparatifs du Gamou à Thiès : la famille Ndiéguene met en garde contre l’homosexualité et l’émigration clandestine"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Bassirou Diomaye Faye nomme Mbaye Ndiaye coordonnateur de l’Inspection générale des Finances"
+   "source": "Seneweb",
+   "title": "Burkina: un influent pasteur enlevé par des \"hommes armés\" à Ouagadougou, selon sa communauté"
   },
   {
    "reason": "pas musique",
-   "source": "Senego",
-   "title": "Assemblée : deux textes majeurs adoptés sur la protection sociale et l’autonomisation des femmes"
+   "source": "Seneweb",
+   "title": "Tambacounda : plus de 8 millions FCFA soutirés à des parents pour un faux voyage vers l’Espagne"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Seneweb",
+   "title": "Enceinte à Wakhinane après un viol en Guinée : Le calvaire d’une mineure, son copain arrêté et leur projet de mariage rejeté pour une « ques"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Seneweb",
+   "title": "« De Yawou Dial au Roi des arènes, je suis prêt à affronter n’importe quel lutteur » : Bébé Diène ouvre ses portes à tous ses adversaires"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Seneweb",
+   "title": "Allaitement maternelle et nutrition infantile : Le poids des croyances et des pressions familiales"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Seneweb",
+   "title": "Touba : Quand la mairie entrave la liberté de la presse"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Seneweb",
+   "title": "Barcelone: Hansi Flick affiche ses ambitions, la Ligue des champions en priorité"
   },
   {
    "reason": "pas musique",
@@ -1763,143 +1688,193 @@
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Thiès : l’hommage du Gouverneur Saër Ndao à Babacar Diop et son appel à la discipline citoyenne"
+   "source": "Senego",
+   "title": "Escroquerie en ligne : une femme conduite au parquet, 11 victimes et plus de 6 millions"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3.000 fois (armée russe)"
+   "source": "Senego",
+   "title": "Pape Malick Ndour estime que l’accord avec le FMI ne garantit pas la relance"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Jeux de grattage : « Wurus » et « Xeweul » arrivent avec LONASEPAY, la nouvelle plateforme de la LONASE"
+   "source": "Senego",
+   "title": "Mbagnick Diop plaide pour un pacte national de relance en huit priorités"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa"
+   "source": "Senego",
+   "title": "À Taïba Niassène, Aliou Gory Diouf insiste sur le rôle des guides religieux"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Monument de la Téranga, fresque de Papa Ibra Tall : les Thiessois prennent d’assaut la nouvelle Place de France"
+   "source": "Senego",
+   "title": "Baye Niass : 125 ans après sa naissance, l’étoile de la Fayda continue de briller dans le monde"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Pikine : Une rue va porter le nom de Mame Ndiaye Savon !"
+   "source": "Senego",
+   "title": "Marine, 350 cartons de cuisses de poulet saisis au large de Dakar"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Idrissa Seck : Ce qu’il prépare pour ce mardi…"
+   "source": "Senego",
+   "title": "F2S : échec à la Fonction publique, plan maintenu malgré l’absence du ministre de la Santé"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Noël à Ziguinchor : après 44 ans de conflit, Mgr Jean-Baptiste Valter Manga appelle à « désarmer les cœurs"
+   "source": "Senego",
+   "title": "Sénégal : l’investissement public recule de 10,5 %, le BTP exposé à 236 milliards de moins en 2027"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Tontine à 82,5 millions FCFA : déjà en prison, une infirmière rattrapée par deux nouvelles plaintes"
+   "source": "Senego",
+   "title": "Cité SAED : l’ARCS dénonce une nouvelle invasion des eaux usées de l’UGB"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Lynché puis privé de soins : le calvaire d’un jeune charretier à Guédiawaye"
+   "source": "Senego",
+   "title": "Bassirou Diomaye Faye adresse ses condoléances après le décès du khalife de Loboudou"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Affaire Sonko : tentative de corruption, signalement et enquête de l’OFNAC, les suites pénales possibles"
+   "source": "Senego",
+   "title": "Aminata Angélique Manga demande à Sonko des preuves sur l’offre présumée de 200 millions"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Conférence de presse : TayC rend un bel hommage au public africain, particulièrement sénégalais."
+   "source": "Senego",
+   "title": "Madiambal Diagne : sa demande d’annulation du mandat d’arrêt jugée irrecevable"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Une grande Dame à la tête de l’ONU : deux mois non renouvelables pour gérer la transition, dénouer une impasse et préparer l’après-Guterres "
+   "source": "Senego",
+   "title": "De 12 à 82 ans : Jamm ci Xol Yi fait marcher Dakar et sa banlieue au rythme de la santé"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Anderlecht : Ilay Kamara poussé vers la sortie ?"
+   "source": "Senego",
+   "title": "Tramadol à Kédougou : les saisies dépassent 42 700 comprimés, contre 11 400 en 2025"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Équipe nationale du Sénégal : Tidiam Gomis, prochaine recrue de Patrick Vieira ?"
+   "source": "Senego",
+   "title": "Dr Madior Ly voit une diversion de PASTEF dans les attaques contre Thierno Alassane Sall"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Louga : le camp pénal de Nguidilé mise sur le travail et la réinsertion des détenus"
+   "source": "Senego",
+   "title": "Noël: le curé Henry Mmaduabuchi appelle à la prière et au pardon"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO"
+   "source": "Senego",
+   "title": "El Malick Ndiaye rend hommage au khalife de Louboudou après son décès"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Macron demande au président iranien de cesser les \"actions hostiles\" contre la France, Téhéran dément"
+   "source": "Senego",
+   "title": "Locales à Golf Sud : Mamadou Aw, Kiiraay, veut faire de la commune « la plus attractive du Sénégal »"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Gambie : le syndicat de la presse exhorte le président Barrow à rejeter une loi jugée liberticide"
+   "source": "Senego",
+   "title": "Ama Dia bat Bou Siteu et retrouve le succès après sa défaite contre Boucher Ketchup"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Nécrologie : Fall Babacar Sy, un pilier de la magistrature, tire sa révérence"
+   "source": "Senego",
+   "title": "Clarence Munyai, sprinteur sud-africain, est mort à 28 ans"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Réponse De Sonko À L'Ofnac, FMI, Meeting Pastef: Me Tall, Sans Détour..."
+   "source": "Senego",
+   "title": "Bébé Diène : « Je suis prêt à affronter n’importe quel lutteur »"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Assemblée nationale : Les deux projets de loi du ministère de la Famille adoptés à l’unanimité"
+   "source": "Senego",
+   "title": "« Jërëjëf pour votre accueil » : Emmanuelle Blatmann commence déjà à parler sénégalais"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "OUSMANE SONKO : LES PARADOXES D’UN DISCOURS POLITIQUE À GÉOMÉTRIE VARIABLE (Par Dr Elhadji Mansour DIOP)"
+   "source": "Senego",
+   "title": "Modou Lo en Guinée : son nouveau physique fait réagir le monde de la lutte"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Vélingara : Plus de 4 t de produits impropres à la consommation incinérées"
+   "source": "Senego",
+   "title": "Accord avec le FMI : le FDR réclame les documents et le calendrier des engagements"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Daouda Mine : \"Ousmane Sonko a commis une erreur\""
+   "source": "Senego",
+   "title": "« 72 heures pour sauver Mbayang Diop » : Horizon Sans Frontières lance un SOS au Sénégal"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Diamaguène : Un professeur-surveillant et deux élèves arrêtés avec du haschich"
+   "source": "Senego",
+   "title": "Affaire des 200 millions : « Sonko a tout donné, l’OFNAC doit aller jusqu’au bout »"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "France : un homme en détention provisoire après une agression raciste d’enfants"
+   "source": "Senego",
+   "title": "Gendarmerie nationale : les inscriptions au concours 2027 ouvertes jusqu’au 31 janvier"
   },
   {
    "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "Sonko et les 200 Millions, Autosaisine de l'OFNAC : Le grand Décryptage de Daouda Mine"
+   "source": "Senego",
+   "title": "Noël à la FIDAK : des exposants chrétiens partagent la fête loin de leurs proches"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Jamra : le procureur Dicko désigné homme de l’année"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Politique : Hawa Abdoul Ba et la CAP dévoilent leur vision pour « un Sénégal pour tous »"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Bilan social 2026 au Sénégal : 15 féminicides médiatisés et huit morts à Grand-Yoff"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Cheikh Fatma Diop : « L’économie sénégalaise est malade », le diagnostic sans concession"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Nouveau Code des impôts : un crédit jusqu’à 40 % pour les investissements au Sénégal"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Dans « Aak Abba », Abba reçoit Bineta, du couple Ado"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Burkina Faso : Un pasteur enlevé par des hommes armés"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Un agent de développement poursuivi à Tambacounda pour trafic de migrants présumé"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Guédiawaye : le cimetière catholique ouvrira le 16 janvier 2027, avec des inhumations en caveaux"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Senego",
+   "title": "Menace d’intervention militaire à Cuba: la Chine envoie un message clair aux États-Unis"
   },
   {
    "reason": "pas musique",
@@ -1958,61 +1933,6 @@
   },
   {
    "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Feok Festival Archives"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Regal Film Festival and Awards (REFFA) 2026 Archives"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "YFM honours Nokus at 17th Area Codes Jam"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "All set for a spectacular night at Citiuation All-White Party 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Nigeria ahead of Ghana in filmmaking – Mahama"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Trade Fair redevelopment: A new chapter or a continuing vision? The cost of changing course"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Bulsa Traditional Area celebrates heritage, ancestral resistance at Feok Festival"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "All set for 2026 Citiuation All White Party"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Make Ghanaian products your Christmas gifts – Dzifa Gomashie urges public"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Oka Ma Fo Archives"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Citi Newsroom",
-   "title": "Mahama calls for stronger intellectual property protection for filmmakers"
-  },
-  {
-   "reason": "pas musique",
    "source": "GhanaWeb",
    "title": "Watch as Dr Ayew Afriyie joins Hilltop Executive Fitness Club for annual thanksgiving service"
   },
@@ -2024,7 +1944,12 @@
   {
    "reason": "pas musique",
    "source": "GhanaWeb",
-   "title": "I was a fool; I had four cars but rented a single room - Broda Sammy"
+   "title": "‘I don’t want confusion after my death like Kantanka and Lumba’ – Mzbel"
+  },
+  {
+   "reason": "pas musique",
+   "source": "GhanaWeb",
+   "title": "LIVESTREAMED: Mahama, Opoku-Agyemang serve as patrons of Presidential Christmas service"
   },
   {
    "reason": "pas musique",
@@ -2034,7 +1959,7 @@
   {
    "reason": "pas musique",
    "source": "GhanaWeb",
-   "title": "LIVESTREAMED: Mahama, Opoku-Agyemang serve as patrons of Presidential Christmas service"
+   "title": "GJA awards cash prize to Best Student Journalist Jennifer Frimpong Wiredu"
   },
   {
    "reason": "pas musique",
@@ -2103,6 +2028,56 @@
   },
   {
    "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Feok Festival Archives"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Regal Film Festival and Awards (REFFA) 2026 Archives"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "All set for a spectacular night at Citiuation All-White Party 2026"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Nigeria ahead of Ghana in filmmaking – Mahama"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Trade Fair redevelopment: A new chapter or a continuing vision? The cost of changing course"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Bulsa Traditional Area celebrates heritage, ancestral resistance at Feok Festival"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "All set for 2026 Citiuation All White Party"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Make Ghanaian products your Christmas gifts – Dzifa Gomashie urges public"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Oka Ma Fo Archives"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Citi Newsroom",
+   "title": "Mahama calls for stronger intellectual property protection for filmmakers"
+  },
+  {
+   "reason": "pas musique",
    "source": "CAF",
    "title": "CAF announces Rayana Assi and Bovi as Masters of Ceremonies for CAF Awards 2026 in Lagos"
   },
@@ -2135,11 +2110,6 @@
    "reason": "pas musique",
    "source": "CAF",
    "title": "Lagos: Where entertainment, commerce and football converge for CAF Awards 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "CAF",
-   "title": "Vote for the CAF Goal of the Year"
   },
   {
    "reason": "pas musique",
@@ -2204,37 +2174,37 @@
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "Hong Kong Public Performance Royalties: Check the Recording Licence, Not Just CASH"
+   "title": "Claim Finnish Plays Back Three Years: Order the Backlog Oldest First"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "AI Music’s Real Fight Is Over Who Gets to Say No"
+   "title": "Deezer’s 100% AI Filter Puts a Classification Between Your Track and Search"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "Deezer Activates Filter to Hide 100% AI-Generated Music"
+   "title": "Name the Producer and the Arranger Before You Deliver"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "AFM Asks Judge to Expand AI Lawsuit Against Universal and Warner"
+   "title": "Recording Royalties Follow the Log: Build One Per Territory"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "IPRS’s 8.5% Growth Is Smaller Than Its Accounting Change"
+   "title": "Colombia Dropped Its Ticket Tax. The Foreign Artist Is the Open Question"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "Turkish Folk Arrangements: File the Arranger Share Before Release"
+   "title": "Finland Gramex Royalties: No Phonogram Report, No Payment"
   },
   {
    "reason": "pas Afrique",
    "source": "The InterSpace Daily",
-   "title": "Japan Names Two Bodies to Collect Its New Shop-Play Right for Recordings"
+   "title": "Philippine Recording Royalties for 2025 Total ₱13m, About US$203,000"
   },
   {
    "reason": "pas musique",
@@ -2285,6 +2255,11 @@
    "reason": "pas musique",
    "source": "TechCabal",
    "title": "Why Nigerian receiving banks are blind to active scams today"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Techeconomy",
+   "title": "Truecaller Blocked 48.9 Billion Spam Calls in Nigeria in 2026"
   },
   {
    "reason": "pas musique",
@@ -2573,21 +2548,6 @@
   },
   {
    "reason": "pas musique",
-   "source": "IFPI",
-   "title": "Operation 404 Targets Illegal Telegram Networks Across Latin America"
-  },
-  {
-   "reason": "pas musique",
-   "source": "IFPI",
-   "title": "An output-based training levy is the wrong response to the challenges posed by generative AI"
-  },
-  {
-   "reason": "spam",
-   "source": "IFPI",
-   "title": "search"
-  },
-  {
-   "reason": "pas musique",
    "source": "Festival Insights",
    "title": "What to expect and how to prepare for Martyn’s Law"
   },
@@ -2637,81 +2597,6 @@
    "title": "ESNS completes its line-up for 2027"
   },
   {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Music Industry News: The Latest"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Hypebot",
-   "title": "10 Brief Histories to Read Over the Holidays"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Podcaster, Writer & Consultant Jay Gilbert Shares His 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Gee Davy of AIM Shares Her 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Virginie Berger of Neutune Shares Her 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Ty Roberts of MusiMap Shares His 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Hypebot",
-   "title": "Happy Holidays and Season's Greetings From Hypebot"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Your Morning Coffee Podcast: Top UMG Women Out, Teenagers and AI, 2026 Stories, More."
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Samantha Sawyer of MassiveMusic Shares Her 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Audio Engineer & Podcaster Bobby Owsinski Shares His 2027 Music Industry Predictions"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Superfan App Shakeout: Why Artists Are Pivoting to AI Tools"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Lalu's Corner: The Rollout Is a Reply"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Ten Stories the Music Business Should Have Been Watching in 2026"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Big Ocean on Writing Sign Language Into Their Choreography"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Hypebot",
-   "title": "Music Is Play. (And the Industry Needs to Embrace That.)"
-  },
-  {
    "reason": "pas musique",
    "source": "PwC Africa Entertainment & Media Outlook",
    "title": "Media: Assurance, tax, consulting services"
@@ -2734,7 +2619,17 @@
   {
    "reason": "pas musique",
    "source": "PwC Africa Entertainment & Media Outlook",
+   "title": "SEC now—2026 AICPA & CIMA Conference takeaways"
+  },
+  {
+   "reason": "pas musique",
+   "source": "PwC Africa Entertainment & Media Outlook",
    "title": "SEC now—SPACs are back"
+  },
+  {
+   "reason": "pas musique",
+   "source": "PwC Africa Entertainment & Media Outlook",
+   "title": "SEC now—Non-GAAP 2026 comment letter trends"
   },
   {
    "reason": "pas musique",
@@ -2842,6 +2737,121 @@
    "title": "India - Corporate - Group taxation"
   },
   {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Music Industry News: The Latest"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Hypebot",
+   "title": "10 Brief Histories to Read Over the Holidays"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Podcaster, Writer & Consultant Jay Gilbert Shares His 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Gee Davy of AIM Shares Her 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Virginie Berger of Neutune Shares Her 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Ty Roberts of MusiMap Shares His 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Hypebot",
+   "title": "Happy Holidays and Season's Greetings From Hypebot"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Your Morning Coffee Podcast: Top UMG Women Out, Teenagers and AI, 2026 Stories, More."
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Samantha Sawyer of MassiveMusic Shares Her 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Audio Engineer & Podcaster Bobby Owsinski Shares His 2027 Music Industry Predictions"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Superfan App Shakeout: Why Artists Are Pivoting to AI Tools"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Lalu's Corner: The Rollout Is a Reply"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Ten Stories the Music Business Should Have Been Watching in 2026"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Big Ocean on Writing Sign Language Into Their Choreography"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Hypebot",
+   "title": "Music Is Play. (And the Industry Needs to Embrace That.)"
+  },
+  {
+   "reason": "pas musique",
+   "source": "IFPI",
+   "title": "Operation 404 Targets Illegal Telegram Networks Across Latin America"
+  },
+  {
+   "reason": "pas musique",
+   "source": "IFPI",
+   "title": "An output-based training levy is the wrong response to the challenges posed by generative AI"
+  },
+  {
+   "reason": "spam",
+   "source": "IFPI",
+   "title": "search"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Expresso das Ilhas",
+   "title": "Putin diz que trégua de Natal está a ser respeitada por ambos os países"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Expresso das Ilhas",
+   "title": "Papa destaca \"guerras no mundo e injustiças dos pobres\" na missa de Natal"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Expresso das Ilhas",
+   "title": "Bispo Dom Teodoro Tavares apela à proximidade, solidariedade e paz neste Natal"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Expresso das Ilhas",
+   "title": "Primeiro-ministro Francisco Carvalho apela à união e à esperança na mensagem de Natal"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Expresso das Ilhas",
+   "title": "Cruz Vermelha de Cabo Verde faz balanço positivo de 2026, apesar dos desafios financeiros e climáticos"
+  },
+  {
    "reason": "pas musique",
    "source": "Expresso das Ilhas",
    "title": "São Vicente promove Natal com actividades para crianças e idosos e acções solidárias"
@@ -2865,21 +2875,6 @@
    "reason": "pas musique",
    "source": "Expresso das Ilhas",
    "title": "Rua de Lisboa acolhe três dias de festas"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Expresso das Ilhas",
-   "title": "Macron pede ao Irão que ponha fim às \"acções hostis\" contra a França"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Expresso das Ilhas",
-   "title": "Presidente da Assembleia Nacional alerta para riscos de interferência entre os órgãos de soberania"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Expresso das Ilhas",
-   "title": "​Sargaço nas zonas costeiras do país: INSP alerta para risco à saúde pública"
   },
   {
    "reason": "pas Afrique",
@@ -3009,52 +3004,52 @@
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Tanzania-China run to commemorate Mwalimu Nyerere by dewi11"
+   "title": "Comment on Why media should rejoice for notable freedom by HealthPlus"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Tanzania sets 2040 target to eradicate sheep, goat disease by dewi11"
+   "title": "Comment on No cause for alarm on EACOP execution – govt by Robertglure"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Tanzania, Mozambique pledge to strengthen cooperation against security threats by dewi11"
+   "title": "Comment on No cause for alarm on EACOP execution – govt by Robertglure"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on MV Liemba’s rehabilitation promises better services by hellogpt"
+   "title": "Comment on No cause for alarm on EACOP execution – govt by Jacobhep"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Tanzania taps migration potential by dewi11"
+   "title": "Comment on Experts eye gene therapy in treating sickle cell by Robertglure"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on TOWARDS TANZANIA DEVELOPMENT VISION 2050: How UNESCO National Commission advances digital learning for knowledge-based society by"
+   "title": "Comment on CCM urges patience over October 29 probe by Andrea Flores"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on How ETS has enhanced tax compliance by Gaynell Leonhart"
+   "title": "Comment on Elon Musk and Prince Andrew named in new Epstein files by oteli sankt peterburg 32"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Hongera Mhe. Dkt. Samia Suluhu Hassan by hellogpt"
+   "title": "Comment on No cause for alarm on EACOP execution – govt by Robertglure"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on Dr Mwinyi, UNEP agree to deepen cooperation in environmental conservation for sustainable development by hellogpt"
+   "title": "Comment on Algiers Trade Fair: A chance Tanzanians shouldn’t miss by google seo service"
   },
   {
    "reason": "spam",
    "source": "Daily News Tanzania",
-   "title": "Comment on FIBA Zone 5 hoops light up Dar arena today by Maren Solberg"
+   "title": "Comment on It’s rich Swahili poetry on Zouk-rhumba beat that spellbinds Christmas music menu by automaty za PeníZe přes paypal"
   },
   {
    "reason": "pas musique",
@@ -3109,32 +3104,12 @@
   {
    "reason": "pas musique",
    "source": "Pulse Uganda",
-   "title": "What Kampala smelled like in 2026 according to Daniel Otim, Daniel Perfumes founder"
+   "title": "The League FC crowned champions of MultiChoice Uganda’s Expect Cup"
   },
   {
    "reason": "pas musique",
    "source": "Pulse Uganda",
-   "title": "Gen Mugisha Muntu released from military custody on Christmas Day"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "Minister Balaam's video spoon-feeding children sends shockwaves across Africa"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "Over 10,000 attend 22BET - powered Ani Yani watch party at Hamz Stadium"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "Judith Babirye: How Bobi Wine reeled me into NUP"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "Isaiah Katumwa hails ‘new beginning’ after wedding with minister Nabakooba"
+   "title": "Museveni tips Ugandans on good parenting in Christmas message"
   },
   {
    "reason": "pas musique",
@@ -3144,32 +3119,17 @@
   {
    "reason": "pas musique",
    "source": "Pulse Uganda",
-   "title": "Uganda’s Next Business Divide: Why Eligu Ronald Says Digital Skills and AI Are Now Survival Tools"
+   "title": "What Kampala smelled like in 2026 according to Daniel Otim, Daniel Perfumes founder"
   },
   {
    "reason": "pas musique",
    "source": "Pulse Uganda",
-   "title": "5 things to know about Denise Ayebare, Uganda’s new voice for Africa at the Commonwealth"
+   "title": "Judith Babirye: How Bobi Wine reeled me into NUP"
   },
   {
    "reason": "pas musique",
    "source": "Pulse Uganda",
-   "title": "Kampala set for all-white party as Mediterraneo closes 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "The League FC crowned champions of MultiChoice Uganda’s Expect Cup"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Pulse Uganda",
-   "title": "MultiChoice Uganda expands local content with Wan Luo TV addition"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Mdundo (communiqués investisseurs)",
-   "title": "Sleep Cycle presents the Group following the acquisition of Audiowell"
+   "title": "Gen Mugisha Muntu released from military custody on Christmas Day"
   },
   {
    "reason": "pas musique",
@@ -3217,174 +3177,59 @@
    "title": "EQS-News: Verve Group Media SE: Appointment of Nomination Committee"
   },
   {
-   "reason": "pas Afrique",
-   "source": "The Ticketing Business",
-   "title": "New Portland concert venue named Stumptown Music Hall"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "The Ticketing Business",
-   "title": "NITO publishes ‘Working Together to Support Live Music’ survey"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "The Ticketing Business",
-   "title": "Summer concert series in South Wales generates £70m"
+   "reason": "pas musique",
+   "source": "Citizen Digital",
+   "title": "South African 200m record holder Munyai dead at 28"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Pink adds more dates to Sphere residency"
+   "source": "Citizen Digital",
+   "title": "Dualling of Nairobi-Mombasa highway to begin early 2027"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "UK government officially introduces Resale of Tickets Bill"
+   "source": "Citizen Digital",
+   "title": "Gachagua alleges Ruto's plot to rig 2027 polls through IEBC CEO Ethekon"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "AEG reportedly hires bankers to explore IPO"
+   "source": "Citizen Digital",
+   "title": "Vivian Cheruiyot headlines Houston Marathon star cast"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Backstreet Boys break Priority ticket sales record with The O2 residency"
+   "source": "Citizen Digital",
+   "title": "We shall not allow intimidation, blackmail of IEBC; DCI Amin tells politicians"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "South Korean entertainment companies join forces to expand reach of K-dance"
+   "source": "Citizen Digital",
+   "title": "Pakistan shuts Al Jazeera office after coverage of militant attack"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Live Nation to acquire majority stake in three Stockholm venues"
+   "source": "Citizen Digital",
+   "title": "King Charles III says new technology must not 'eclipse' our humanity"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Brown University partners with Paciolan"
+   "source": "Citizen Digital",
+   "title": "Dozens killed in four days of Kinshasa flooding"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "SPFL hands Rangers ticketing sanction"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "The Ticketing Business",
-   "title": "Cuelight launches all-in-one operating platform for live music"
+   "source": "Citizen Digital",
+   "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "MK Dons acquire National Bowl"
+   "source": "Citizen Digital",
+   "title": "Forest boss Glasner stunned by Man Utd's decline"
   },
   {
    "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Superstruct Entertainment rebrands as Super Entertainment"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "The Ticketing Business",
-   "title": "Laylo finds bots accounted for nearly half of sign-ups across most targeted concert drops"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Clyx partners with Coffee & Chill"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Liverpool FC reduces Carabao Cup semi-final ticket prices as part of ‘Nice One’ campaign"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "StubHub updates rules for customers wanting to complain"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Big East extends ticketing and hospitality partnership with Elevate"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Fever named official ticketing partner for Amsterdam’s A’DAM Tower attractions"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Broadway grosses $1bn for season"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Opinion: reach shouldn’t cost sellers their control"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Eden Gardens launches QR-based e-ticket entry for Zimbabwe ODI"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Maringá FC retains discounted ticket scheme for charitable fans"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Tickets for new NRL side Perth Bears go on sale"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Beyond primary and resale: how AI will change the way tickets move"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "24 Hours of Le Mans renews with SECUTIX after record year"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Tickets to go on sale for F1 The Show in Milan"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "FrequentFan launches personal AI agent and reward currency for sports events"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Zee Entertainment to acquire majority stake in White Fox’s live entertainment business"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Rugby league’s Magic Weekend sells 25,000 tickets before general sale"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Malmö FF, Oatly turn jersey into season ticket"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "Brazil 2027 sets FIFA Women’s World Cup single-day ticket sales record"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Ticketing Business",
-   "title": "FA apologises after Wembley ticketing issues prompt resale concerns"
+   "source": "Citizen Digital",
+   "title": "Ugandan ex-army chief freed from detention: political party"
   },
   {
    "reason": "pas musique",
@@ -3494,12 +3339,12 @@
   {
    "reason": "pas musique",
    "source": "Citizen Digital",
-   "title": "Kalonzo faults Ruto for high cost of living, maintains opposition’s move on IEBC"
+   "title": "Turkish court frees journalist held for 101 days over LGBTQ article"
   },
   {
    "reason": "pas musique",
    "source": "Citizen Digital",
-   "title": "Turkish court frees journalist held for 101 days over LGBTQ article"
+   "title": "Kalonzo faults Ruto for high cost of living, maintains opposition’s move on IEBC"
   },
   {
    "reason": "pas musique",
@@ -3527,59 +3372,164 @@
    "title": "How could US chip laws impact China and global trade?"
   },
   {
-   "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Gov’t warns of unsafe skin-lightening products as 75 pharmacies closed"
+   "reason": "pas Afrique",
+   "source": "The Ticketing Business",
+   "title": "New Portland concert venue named Stumptown Music Hall"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "The Ticketing Business",
+   "title": "Summer concert series in South Wales generates £70m"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Kenya Police FC hit with FIFA transfer ban for three consecutive windows"
+   "source": "The Ticketing Business",
+   "title": "Pink adds more dates to Sphere residency"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations"
+   "source": "The Ticketing Business",
+   "title": "Live Nation to acquire majority stake in three Stockholm venues"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "KWS urges Kenyans to visit national parks during festive season"
+   "source": "The Ticketing Business",
+   "title": "UK government officially introduces Resale of Tickets Bill"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "OpenAI reveals details on virtual wedding arranged by agents"
+   "source": "The Ticketing Business",
+   "title": "AEG reportedly hires bankers to explore IPO"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Man throws twin babies from third-floor apartment in Paris suburb"
+   "source": "The Ticketing Business",
+   "title": "Backstreet Boys break Priority ticket sales record with The O2 residency"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Suicide bomber kills at least 27 in northwest Pakistan"
+   "source": "The Ticketing Business",
+   "title": "South Korean entertainment companies join forces to expand reach of K-dance"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Guinea-Bissau pardons nine jailed for failed 2022 coup"
+   "source": "The Ticketing Business",
+   "title": "Brown University partners with Paciolan"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Museveni's party NRM endorses son Muhoozi as his successor"
+   "source": "The Ticketing Business",
+   "title": "SPFL hands Rangers ticketing sanction"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "The Ticketing Business",
+   "title": "Cuelight launches all-in-one operating platform for live music"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "Liverpool's Iraola in search of consistency"
+   "source": "The Ticketing Business",
+   "title": "MK Dons acquire National Bowl"
   },
   {
    "reason": "pas musique",
-   "source": "Citizen Digital",
-   "title": "KNH restricts tower block access for 10 days"
+   "source": "The Ticketing Business",
+   "title": "Superstruct Entertainment rebrands as Super Entertainment"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "The Ticketing Business",
+   "title": "Laylo finds bots accounted for nearly half of sign-ups across most targeted concert drops"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Clyx partners with Coffee & Chill"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Liverpool FC reduces Carabao Cup semi-final ticket prices as part of ‘Nice One’ campaign"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "StubHub updates rules for customers wanting to complain"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Big East extends ticketing and hospitality partnership with Elevate"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Fever named official ticketing partner for Amsterdam’s A’DAM Tower attractions"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Broadway grosses $1bn for season"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Opinion: reach shouldn’t cost sellers their control"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Eden Gardens launches QR-based e-ticket entry for Zimbabwe ODI"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Maringá FC retains discounted ticket scheme for charitable fans"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Tickets for new NRL side Perth Bears go on sale"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Beyond primary and resale: how AI will change the way tickets move"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "24 Hours of Le Mans renews with SECUTIX after record year"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Tickets to go on sale for F1 The Show in Milan"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "FrequentFan launches personal AI agent and reward currency for sports events"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Zee Entertainment to acquire majority stake in White Fox’s live entertainment business"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Malmö FF, Oatly turn jersey into season ticket"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "Brazil 2027 sets FIFA Women’s World Cup single-day ticket sales record"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Ticketing Business",
+   "title": "FA apologises after Wembley ticketing issues prompt resale concerns"
   },
   {
    "reason": "pas musique",
@@ -3639,6 +3589,26 @@
   {
    "reason": "pas musique",
    "source": "TSA Algérie",
+   "title": "Tizi-Ouzou : l’enfant attaqué par un loup doré est « indemne »"
+  },
+  {
+   "reason": "pas musique",
+   "source": "TSA Algérie",
+   "title": "Algérie : nouvelle classification et nouvelles règles pour la Protection civile"
+  },
+  {
+   "reason": "pas musique",
+   "source": "TSA Algérie",
+   "title": "Port d’Alger : un véhicule bourré d’ecstasy en provenance de Marseille intercepté"
+  },
+  {
+   "reason": "pas musique",
+   "source": "TSA Algérie",
+   "title": "Le boom des ongleries en Algérie : la mode des faux ongles explose"
+  },
+  {
+   "reason": "pas musique",
+   "source": "TSA Algérie",
    "title": "Startups : l’Algérie relève le plafond du financement participatif"
   },
   {
@@ -3668,163 +3638,148 @@
   },
   {
    "reason": "pas musique",
-   "source": "TSA Algérie",
-   "title": "Saïd Sayoud : des bus « made in Algeria » sortiront des usines en 2027"
-  },
-  {
-   "reason": "pas musique",
-   "source": "TSA Algérie",
-   "title": "Paiement électronique : Djezzy et la BNA s’allient pour équiper des commerçants en TPE"
-  },
-  {
-   "reason": "pas musique",
-   "source": "TSA Algérie",
-   "title": "Tebboune entame un dialogue politique pour « consolider le front intérieur »"
-  },
-  {
-   "reason": "pas musique",
-   "source": "TSA Algérie",
-   "title": "Air Algérie lance une ligne directe entre Alger et Athènes"
+   "source": "La Presse de Tunisie",
+   "title": "Classement FIFA 2026 : deux sélections arabes parmi les dix plus prolifiques"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "L’acteur syrien Jihad Saad à la découverte du patrimoine historique de Carthage"
+   "title": "Phosphate et huile d’olive : De nouvelles impulsions pour les secteurs stratégiques"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Huile d’olive et dattes : la Tunisie veut renforcer ses exportations vers les marchés africains"
+   "title": "Stockage de biens : Le ministère du Commerce veut renforcer la confiance…"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Sucre, riz et thé : 350 tonnes supplémentaires injectées sur le marché ce week-end"
+   "title": "Gestion des déchets : la Libye s’intéresse à l’expérience tunisienne"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Recrutement en Italie : l’ATCT annonce de nouvelles offres d’emploi dans le textile"
+   "title": "El Haouaria bientôt classée commune touristique ?"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Une chercheuse de l’Institut Pasteur de Tunis primée pour ses travaux sur l’antibiorésistance"
+   "title": "Gouvernance environnementale : Un nouveau pilier de la performance de l’entreprise"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Gaz algérien : Maher Ketari propose un paiement en dinars pour préserver les réserves en devises"
+   "title": "Le loup doré africain est bien présent en Tunisie : représente-t-il un danger pour l’homme ?"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Covid-19 en Tunisie : la situation reste rassurante, selon Riadh Daghfous"
+   "title": "Huile d’olive et dattes : la Tunisie explore de nouveaux débouchés en Afrique australe"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Ligue 1 – 12e journée : où regarder les matchs du Stade Tunisien et du CA Bizertin ?"
+   "title": "Baisse ponctuelle des prix : L’arbre qui cache la forêt…"
   },
   {
    "reason": "pas musique",
    "source": "La Presse de Tunisie",
-   "title": "Ligue 1 tunisienne – 12e journée : le Stade Tunisien et le CA Bizertin à l’épreuve"
-  },
-  {
-   "reason": "pas musique",
-   "source": "La Presse de Tunisie",
-   "title": "Corruption financière : six ans de prison pour la sœur de Leïla Ben Ali et son époux"
+   "title": "Une chercheuse tunisienne primée en Libye pour ses travaux sur la résistance aux antibiotiques"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "FIFA : 6,4 milliards de dollars mobilisés pour le développement du football entre 2027 et 2030"
+   "title": "Cybercriminalité : l'ONU presse les Etats à ratifier son traité"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Cuba : la Chine exhorte les États-Unis à renoncer aux menaces d’intervention militaire"
+   "title": "OCP : une deuxième émission de 5 MMDH sursouscrite"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Le Roi Mohammed VI présente ses condoléances au Roi Salmane après le décès de la Princesse Mashael bint Abdelaziz"
+   "title": "Entreprises japonaises : cap sur l’expansion au Royaume"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Délais d’attente, médicaments, équipements médicaux : les mesures pour redresser les hôpitaux publics"
+   "title": "Cybersécurité : l’IA accélère les cyberattaques et épuise les équipes de défense"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Textile-habillement : Hejira veut sortir de la sous-traitance"
+   "title": "Liquidité bancaire : le déficit se creuse à 147,4 milliards de dirhams à fin décembre"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Sécurité hydrique : le Maroc vise 1,8 md de m³ d’eau dessalée/an et 27 mds de m³ de capacité de stockage d’ici 2031"
+   "title": "Conserves de sardines : dépendante du Maroc, l'industrie espagnole sous pression"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Revue de presse de ce vendredi 25 décembre 2026"
+   "title": "Larache: plus de 15.000 tonnes de produits de la pêche débarquées à fin novembre"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Alger et le zelli(d)ge : Frankenstein à l’abordage!"
+   "title": "Budget : le MEF identifie les risques qui menacent ses équilibres"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Maroc-Espagne : les cartes militaires rebattues"
+   "title": "Mondial 2030 : La Fondation Maroc 2030 passe en revue les chantiers d’infrastructures"
   },
   {
    "reason": "pas musique",
    "source": "Hespress FR",
-   "title": "Les températures attendues ce vendredi 25 décembre 2026"
+   "title": "Le roi Charles III appelle à ne pas laisser l'IA \"éclipser\" notre humanité"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Nearly two in three older Moroccan migrants in the Netherlands feel lonely"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Nine face trial in Granada over hashish smuggling from Morocco"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Moroccan serial killers #9: Brahim Anza, the killer behind prison bars"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Three students injured in tribal clashes at Moulay Idriss Zerhoun school"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Morocco launches MOREXi index to track export trends"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Casablanca Stock Exchange honors six students in stock market championship"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Poland eyes a role in Morocco’s 2030 World Cup investment drive"
   },
   {
-   "reason": "spam",
-   "source": "Audiomack Creators",
-   "title": "- Audiomack"
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "Morocco’s wheat imports expected to fall in the 2026–2027 season"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Yabiladi",
+   "title": "RNI dissolves congress preparatory committee amid leadership rift"
   },
   {
    "reason": "pas musique",
@@ -3862,24 +3817,54 @@
    "title": "Kenitra man jailed for four years after assaulting schoolgirl and stealing phone"
   },
   {
-   "reason": "pas musique",
-   "source": "Yabiladi",
-   "title": "Algeria hands over 49 Moroccan migrants at Zouj Bghal border"
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
+  },
+  {
+   "reason": "spam",
+   "source": "Audiomack Creators",
+   "title": "- Audiomack"
   },
   {
    "reason": "pas musique",
-   "source": "Yabiladi",
-   "title": "Technopark Morocco is developing a strategy to better support startups"
+   "source": "Egyptian Streets",
+   "title": "Egypt Condemns RSF Attack on Sudan’s Border From Ethiopia"
   },
   {
    "reason": "pas musique",
-   "source": "Yabiladi",
-   "title": "Morocco 2030 Foundation reviews World Cup preparations"
+   "source": "Egyptian Streets",
+   "title": "Egypt Condemns Damascus Explosion That Left Three Dead"
   },
   {
    "reason": "pas musique",
-   "source": "Yabiladi",
-   "title": "Morocco’s Aït Boudlal extends Rennes contract until 2030"
+   "source": "Egyptian Streets",
+   "title": "Egypt Plans to List Military-Owned ChillOut Fuel Stations"
   },
   {
    "reason": "pas musique",
@@ -3913,23 +3898,13 @@
   },
   {
    "reason": "pas musique",
-   "source": "Egyptian Streets",
-   "title": "In Cairo, Where Will They Bury me?"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Egyptian Streets",
-   "title": "Egypt Executes Four Men Convicted of Sexually Abusing Children at Cairo School"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Egyptian Streets",
-   "title": "36% of Egyptians Living in Poverty as Inflation Eats into Household Budgets"
+   "source": "The Citizen Tanzania",
+   "title": "The stars we lost, the industry we must build"
   },
   {
    "reason": "pas musique",
    "source": "The Citizen Tanzania",
-   "title": "The stars we lost, the industry we must build"
+   "title": "Makonda to officiate opening of Bibi Titi Mohamed Festival in Rufiji"
   },
   {
    "reason": "pas musique",
@@ -3940,16 +3915,6 @@
    "reason": "pas musique",
    "source": "The Citizen Tanzania",
    "title": "Jose Chameleone’s burial set for today in Mityana, Uganda"
-  },
-  {
-   "reason": "spam",
-   "source": "The Citizen Tanzania",
-   "title": "Ramson Ismail"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Citizen Tanzania",
-   "title": "Makonda to officiate opening of Bibi Titi Mohamed Festival in Rufiji"
   },
   {
    "reason": "pas musique",
@@ -3975,6 +3940,11 @@
    "reason": "pas musique",
    "source": "The Citizen Tanzania",
    "title": "The year in film: Big screens, bigger stories and unforgettable drama"
+  },
+  {
+   "reason": "spam",
+   "source": "The Citizen Tanzania",
+   "title": "Ramson Ismail"
   },
   {
    "reason": "pas musique",
@@ -4070,6 +4040,56 @@
    "reason": "pas musique",
    "source": "The Citizen Tanzania",
    "title": "The women helping businesses turn clients’ enquiries into sales"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Powerball results for Friday, December 25 2026"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Ebola cases in rebel-held Congo exceed official figures, documents show"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Sbahle Mpisane’s family asks for privacy while they mourn her death"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "WATCH | 12,500-tonne bridge rotated into place over two major rail lines in SW China"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "SA 200m record holder Clarence Munyai dies at age 28"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Mpumalanga welcomes 24 bundles of joy on Xmas Day"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Consumers warned against borrowing to fund festive celebrations"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Trump says US will weigh military action against Cuba over coming weeks"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Gaza international force to begin operations within 3 months, Israeli FM says"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sunday World",
+   "title": "Floods kill 115 in Congo’s capital this week, health ministry report shows"
   },
   {
    "reason": "pas musique",
@@ -4169,6 +4189,16 @@
   {
    "reason": "pas musique",
    "source": "The Namibian",
+   "title": "Over N$73 000 stolen in weekend break-ins"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Namibian",
+   "title": "NamWater confirms cyberattack"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Namibian",
    "title": "Tsumeb mayor urges residents to help build ‘modern city’"
   },
   {
@@ -4205,66 +4235,6 @@
    "reason": "pas musique",
    "source": "The Namibian",
    "title": "Challenges and progress in Namibia’s fight against wildlife crime"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Namibian",
-   "title": "Discover Namibia Like a Local"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Namibian",
-   "title": "Elephant’s grief becomes a haunting portrait"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Ebola cases in rebel-held Congo exceed official figures, documents show"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Sbahle Mpisane’s family asks for privacy while they mourn her death"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "WATCH | 12,500-tonne bridge rotated into place over two major rail lines in SW China"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "SA 200m record holder Clarence Munyai dies at age 28"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Mpumalanga welcomes 24 bundles of joy on Xmas Day"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Consumers warned against borrowing to fund festive celebrations"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Trump says US will weigh military action against Cuba over coming weeks"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Gaza international force to begin operations within 3 months, Israeli FM says"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Floods kill 115 in Congo’s capital this week, health ministry report shows"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sunday World",
-   "title": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait"
   },
   {
    "reason": "pas musique",
@@ -4318,78 +4288,48 @@
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "2027: Reject violence, ethnic, religious division, Peter Obi urges Nigerians"
+   "source": "NBC News Namibie",
+   "title": "PRESIDENT CONSOLES FAMILY AFTER DEADLY HAVANA FIRE"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Christmas: Jonathan, Fayemi urge Nigerians to embrace love, unity"
+   "source": "NBC News Namibie",
+   "title": "HIMBA COMMUNITY BLENDS CULTURE WITH CHRISTMAS"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Ahmed Musa joins new club in Nepal after exiting Kano Pillars"
+   "source": "NBC News Namibie",
+   "title": "NANKUDU HOSPITAL STAFF BRING CHRISTMAS JOY"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Casino Online South Africa 2026: Top real money sites"
+   "source": "NBC News Namibie",
+   "title": "KEETMANSHOOP RESIDENT HOSTS DUMPSITE CHRISTMAS PARTY"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Doctors seek intervention as Diphtheria kills 118 patients at Kano hospital"
+   "source": "NBC News Namibie",
+   "title": "KATIMA MULILO WELCOMES FIVE CHRISTMAS GIRLS"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Police arrest four in separate fraud, gunrunning investigations"
+   "source": "NBC News Namibie",
+   "title": "HAVANA FIRE SURVIVORS RECEIVE MATERIALS TO REBUILD"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Christmas: Mbah urges Nigerians to embrace national unity, love"
+   "source": "NBC News Namibie",
+   "title": "WINDHOEK CHRISTIANS CELEBRATE BIRTH OF CHRIST"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Police arrest three vigilantes over man’s disappearance, death"
+   "source": "NBC News Namibie",
+   "title": "ZAMBEZI POLICE INTENSIFY FESTIVE ROAD CHECKS"
   },
   {
    "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Oyo Chief Judge constitutes LG election petition tribunal"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Benue police rescue 19 kidnap victims, warn against night travel"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "APC postpones North-east town hall, mobilisation rally for Tinubu"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "2027: Madiba Foundation launches “Ballot Not Blood” campaign"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Sanwo-Olu wishes Lagos residents peaceful Christmas, reflects on state’s development"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Semi Ajayi backs Hull City to upset Liverpool in festive Premier League clash"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Premium Times",
-   "title": "Friday Sermon: The true message of Jesus Christ, Isa, The Son of Mary!, By Imam Murtadha Gusau"
+   "source": "NBC News Namibie",
+   "title": "UNPAID SECURITY GUARDS FACE BLEAK CHRISTMAS"
   },
   {
    "reason": "pas musique",
@@ -4398,48 +4338,108 @@
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "ZIMBABWE STEPS UP SURVEILLANCE OVER NEW COVID-19 VARIANT"
+   "source": "Premium Times",
+   "title": "Take the peace of Christmas into 2027 election, Mbah charges politicians"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "AFRICAN NATIONS WELCOME FIRST WOMAN UN SECRETARY-GENERAL"
+   "source": "Premium Times",
+   "title": "CitySports distributes 1,000 boots, seeks more support for grassroots football"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "NAM-CSIRT URGES FESTIVE SEASON CYBERSECURITY"
+   "source": "Premium Times",
+   "title": "2027 Politics Watch: Atiku’s nomination hangs in balance, seven governors survive suit"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "WINDHOEK RESIDENTS PREPARE FOR CHRISTMAS"
+   "source": "Premium Times",
+   "title": "2026 Recap: ‘Call of My Life’, ‘Monica 2’, ‘Agbara Nla’, others that shaped Nollywood’s biggest moments"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "PRESIDENT URGES HYGIENE AT EENHANA MATERNITY SHELTER"
+   "source": "Premium Times",
+   "title": "From Ita-Osanyin to Okemosan: Abiodun reflects on God’s grace at Christmas"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "OPUWO ALLOCATES RESIDENTIAL PLOTS TO 111 RESIDENTS"
+   "source": "Premium Times",
+   "title": "ANALYSIS: How Nigeria’s sports sector fared under Tinubu"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "HOMPA KAUNDU URGES WISE FESTIVE SEASON CHOICES"
+   "source": "Premium Times",
+   "title": "HAJJ 2027: Nigeria secures three-year transition to private Hajj operators"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "CHRISTMAS BEHIND BARS AT LÜDERITZ CORRECTIONAL FACILITY"
+   "source": "Premium Times",
+   "title": "Troops kill four terrorists, rescue 25 kidnapped victims in Niger"
   },
   {
    "reason": "pas musique",
-   "source": "NBC News Namibie",
-   "title": "HAMBYUKA URGES RESPONSIBLE CELEBRATIONS"
+   "source": "Premium Times",
+   "title": "Ex-Super Eagles star Sone Aluko handed Ipswich Town interim coaching role"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "Court accuses Kwankwaso’s son, NDC supporters of holding officials hostage"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "Mutfwang admits failure to return Plateau IDPs home for Christmas"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "Youths, tech professionals rally in Jigawa for Tinubu, Namadi’s reelection"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "Energy Reforms: Jigawa signs ₦1 billion CNG deal, inaugurates electricity commission"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "MOVIE REVIEW: With ‘The Four’, Funke Akindele ventures beyond familiar storytelling"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Premium Times",
+   "title": "Christmas Day Tragedy: 19 dead, 12 injured in stampede at rice distribution event"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Burkina Faso : Quelques grands défis du sport en 2027"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Noël 2026 : Le capitaine Ibrahim Traoré appelle les Burkinabè à rester unis et solidaires"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Noël 2026 à Zorgho : Les fidèles chrétiens invités à cultiver la simplicité, le partage et l’espérance"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Noël en toute sécurité routière : L’ONASER veille au grain"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Noël 2026 : Le Centre international d’évangélisation partage un moment de solidarité avec les personnes vulnérables"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Burkina24",
+   "title": "Communiqué | Les résultats du tirage du Faso Loto 5/90 MIN-NÖGÖ du Jeudi 24 décembre 2026"
   },
   {
    "reason": "pas musique",
@@ -4524,12 +4524,12 @@
   {
    "reason": "pas musique",
    "source": "Daily Monitor Uganda",
-   "title": "Mourners throng Mityana to bid farewell to Chameleone"
+   "title": "Inside mystery over Chamili’s catalogue"
   },
   {
    "reason": "pas musique",
    "source": "Daily Monitor Uganda",
-   "title": "Inside mystery over Chamili’s catalogue"
+   "title": "Mourners throng Mityana to bid farewell to Chameleone"
   },
   {
    "reason": "pas musique",
@@ -4547,9 +4547,24 @@
    "title": "Address grave issues assailing national grid"
   },
   {
+   "reason": "spam",
+   "source": "Daily Monitor Uganda",
+   "title": "Tony Mochama"
+  },
+  {
    "reason": "pas musique",
    "source": "Daily Monitor Uganda",
    "title": "What lives inside you?"
+  },
+  {
+   "reason": "spam",
+   "source": "Daily Monitor Uganda",
+   "title": "Justus Wanga"
+  },
+  {
+   "reason": "spam",
+   "source": "Daily Monitor Uganda",
+   "title": "George Ngigi"
   },
   {
    "reason": "pas musique",
@@ -4572,149 +4587,44 @@
    "title": "From Missouri nights to the world stage: A tribute to Jose Chameleone"
   },
   {
-   "reason": "pas musique",
+   "reason": "spam",
    "source": "Daily Monitor Uganda",
-   "title": "HannzTactiq returns from Amsterdam with new sound for Ugandan documentaries"
+   "title": "Joseph Wangui"
   },
   {
    "reason": "pas musique",
-   "source": "Daily Monitor Uganda",
-   "title": "Kisoro retreat blends art, nature and tourism"
+   "source": "Guinéenews",
+   "title": "Labé-Mali : quatre morts dans deux accidents de la circulation le jour de Noël"
   },
   {
    "reason": "pas musique",
-   "source": "Daily Monitor Uganda",
-   "title": "Business lessons from Jose Chamili and Warren Buffet"
+   "source": "Guinéenews",
+   "title": "Budget 2027 : Impôts, Douanes, Trésor… le gouvernement fixe les conditions d’attribution des primes de performance"
   },
   {
    "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Noël 2026 : Le Centre international d’évangélisation partage un moment de solidarité avec les personnes vulnérables"
+   "source": "Guinéenews",
+   "title": "Usurpation d’identité judiciaire à N’Zérékoré : un faux substitut de la CRIEF démasqué et interpellé"
   },
   {
    "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Noël 2026 à Zorgho : Les fidèles chrétiens invités à cultiver la simplicité, le partage et l’espérance"
+   "source": "Guinéenews",
+   "title": "Kindia : une collision à Séguèyah fait trois morts et plusieurs blessés"
   },
   {
    "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Noël 2026 : Le capitaine Ibrahim Traoré appelle les Burkinabè à rester unis et solidaires"
+   "source": "Guinéenews",
+   "title": "Noël à Boffa : le père Clément Lona prêche »l’amour sans frontières et le pardon sans condition »"
   },
   {
    "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Burkina Faso : Quelques grands défis du sport en 2027"
+   "source": "Guinéenews",
+   "title": "Une vie bien vécue: Mamadi Youla ancien premier – Partie 3 de 3"
   },
   {
    "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Communiqué | Les résultats du tirage du Faso Loto 5/90 MIN-NÖGÖ du Jeudi 24 décembre 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Burkina24",
-   "title": "Burkina Faso : Les dix visages du sport en 2026"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Dédougou : La 5e Région militaire apporte du réconfort aux pupilles de la nation à travers un arbre de Noël"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Daniel Somlaré, pasteur de l’église Viimkuilga de Tampouy : « La réussite de Noël ne se mesure pas aux festivités, mais à la transformation "
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "3e session du Collège des chefs d’Etat de l’AES : les populations saluent les avancées et appellent à renforcer l’unité"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Idéaux de l’AES : le soutien populaire des peuples du Sahel"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Noël: Mgr Prosper Kontiebo invite les Burkinabè à bâtir un monde de paix et de fraternité"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Construction de crèches de Noël : une pratique qui perd ses lettres de noblesse"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "3e session du collège des chefs d’Etat de l’AES: fin du séjour du général d’Armée Abdourahamane Tiani à Ouagadougou"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "3e session du collège des chefs d’Etat de l’AES: retour à Bamako du Président malien, le général d’Armée Assimi Goita"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Parachever la déconnexion"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sidwaya",
-   "title": "Confédération des Etats du Sahel : le Président Abdourahamane Tiani prend les rênes"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Foire de Dakar : les exposants maliens attendent l’évaluation des pertes"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Gao : les services agricoles alertent sur la prochaine récolte"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Emploi : davantage de recrutements privés, mais un solde en recul"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "De 2016 à 2026, dix années de coopération aéroportuaire entre le Mali et Securiport"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "ACACH-Mali : Du ramassage au recyclage"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Sociétés privées de sécurité : les autorités appellent au respect des textes"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Confédération AES : de nouveaux engagements pour accélérer l’intégration"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Foncier : les demandes de titres désormais possibles en ligne"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Contrôle des associations : le gouvernement retire 22 récépissés"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Journal du Mali",
-   "title": "Kayes : la restauration des terres agricoles au cœur des enjeux migratoires"
+   "source": "Guinéenews",
+   "title": "Extraction de bauxité à Boké : Nimba Mining Company atteint le cap des 10 millions de tonnes en 2026"
   },
   {
    "reason": "pas musique",
@@ -4819,6 +4729,11 @@
   {
    "reason": "pas musique",
    "source": "Guinéenews",
+   "title": "Lutte contre stupéfiants à Kankan : sept prévenus écopent de peines de prison"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Guinéenews",
    "title": "OMVS : la Guinée obtient l’ouverture du capital des sociétés de gestion"
   },
   {
@@ -4833,48 +4748,103 @@
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Finances locales : la Guinée veut porter le taux de mobilisation des recettes propres des communes de 37 à 60 % d’ici 2029"
+   "source": "Journal du Mali",
+   "title": "Radioprotection : le gouvernement veut revoir le cadre de 2002"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "BWCS : 144 collaborateurs guinéens promus à de nouvelles responsabilités"
+   "source": "Journal du Mali",
+   "title": "Éducation à Bourem : Bamba demande sa place dans un nouveau projet"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Sénatoriales du 20 décembre : la DGE apporte des précisions sur les résultats provisoires globaux"
+   "source": "Journal du Mali",
+   "title": "Mopti : le couvre-feu reconduit pendant les fêtes"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Une vie bien vécue : Mamadi Youla ancien Premier ministre – 1ère partie de 3"
+   "source": "Journal du Mali",
+   "title": "Centrale solaire de Safo : dix mois de plus pour achever la première phase"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "INTERVIEW : « Le feu doit pouvoir appeler lui-même au secours » : à Mamou, un jeune ingénieur guinéen invente le feu tricolore qui prévient "
+   "source": "Journal du Mali",
+   "title": "Foire de Dakar : les exposants maliens attendent l’évaluation des pertes"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Inde : un Guinéen arrêté avec plus d’un kilogramme de drogue présumée dissimulée dans son organisme"
+   "source": "Journal du Mali",
+   "title": "Gao : les services agricoles alertent sur la prochaine récolte"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Sénatoriales en Guinée : le DG de la DGE rappelle aux futurs élus leur « responsabilité historique »"
+   "source": "Journal du Mali",
+   "title": "Emploi : davantage de recrutements privés, mais un solde en recul"
   },
   {
    "reason": "pas musique",
-   "source": "Guinéenews",
-   "title": "Sénatoriales 2026 à Labé : sans adversaire, Saïkou Oumar Baldé (GMD) rafle le siège préfectoral"
+   "source": "Journal du Mali",
+   "title": "De 2016 à 2026, dix années de coopération aéroportuaire entre le Mali et Securiport"
   },
   {
    "reason": "pas musique",
-   "source": "The Standard Kenya",
-   "title": "Moment of truth: Why Ruto's belated explanation may not erase shoot-in-the-leg orders"
+   "source": "Journal du Mali",
+   "title": "ACACH-Mali : Du ramassage au recyclage"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Journal du Mali",
+   "title": "Sociétés privées de sécurité : les autorités appellent au respect des textes"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Noël 2026 : plus de 100 éléments des FDS mobilisés à Ziniaré"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Sécurité alimentaire : Viimbaoré/Naam renforce les passerelles entre producteurs et acheteurs"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Fête de la nativité 2026 à Dédougou : Noël sous le signe du partage, de la cohésion et de l’espérance"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Réveillon de Noel 2026 : La naissance de l’enfant Jésus célébrée à Banfora"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Le traditionnel message de Noel de Monseigneur Théophile Naré, évêque de Kaya : « Que 2027 soit une année de solidarité »"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Dédougou : La 5e Région militaire apporte du réconfort aux pupilles de la nation à travers un arbre de Noël"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Daniel Somlaré, pasteur de l’église Viimkuilga de Tampouy : « La réussite de Noël ne se mesure pas aux festivités, mais à la transformation "
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "3e session du Collège des chefs d’Etat de l’AES : les populations saluent les avancées et appellent à renforcer l’unité"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Idéaux de l’AES : le soutien populaire des peuples du Sahel"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Sidwaya",
+   "title": "Noël: Mgr Prosper Kontiebo invite les Burkinabè à bâtir un monde de paix et de fraternité"
   },
   {
    "reason": "pas musique",
@@ -4884,17 +4854,7 @@
   {
    "reason": "pas musique",
    "source": "The Standard Kenya",
-   "title": "Procurement board dismisses bid to nullify award in Sh8.1tn Mrima Hill project"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Standard Kenya",
-   "title": "Nothing to smile about: Christmas spending slumps amid cash crunch"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Standard Kenya",
-   "title": "Tributes flow in for former Meru deputy governor Raphael Muriungi"
+   "title": "Oburu rules out ODM presidential bid, backs Ruto's re-election"
   },
   {
    "reason": "pas musique",
@@ -4909,11 +4869,6 @@
   {
    "reason": "pas musique",
    "source": "The Standard Kenya",
-   "title": "More pain for Ruto as Appeals Court refuses to revive Sh323 billion US health deal"
-  },
-  {
-   "reason": "pas musique",
-   "source": "The Standard Kenya",
    "title": "Visitors flock Mbijiwe's home, but where is he?"
   },
   {
@@ -4924,12 +4879,12 @@
   {
    "reason": "pas musique",
    "source": "The Standard Kenya",
-   "title": "Six suspects detained for 21 days over Narok businessman's murder"
+   "title": "Ruto and the ghosts of June 2024: It is not clarification, it is damage control"
   },
   {
    "reason": "pas musique",
    "source": "The Standard Kenya",
-   "title": "US-based Kenyan woman survives attack by caretaker during Christmas visit"
+   "title": "DCI arrest two over lawyer's murder in Homa Bay"
   },
   {
    "reason": "pas musique",
@@ -4962,11 +4917,6 @@
    "title": "Kenyan 'Innovation Ambassador' Attends Innovation festival in Israel"
   },
   {
-   "reason": "spam",
-   "source": "The Standard Kenya",
-   "title": "Mike Kihaki"
-  },
-  {
    "reason": "pas musique",
    "source": "The Standard Kenya",
    "title": "2026 Luo Piny Festival"
@@ -4979,7 +4929,7 @@
   {
    "reason": "pas musique",
    "source": "The Standard Kenya",
-   "title": "6th Piny Luo Festival"
+   "title": "A different approach in fighting crime"
   },
   {
    "reason": "spam",
@@ -4990,6 +4940,21 @@
    "reason": "spam",
    "source": "The Standard Kenya",
    "title": "De - Page 67"
+  },
+  {
+   "reason": "pas musique",
+   "source": "The Standard Kenya",
+   "title": "East Africa's entertainment industry eyes regional growth"
+  },
+  {
+   "reason": "spam",
+   "source": "The Standard Kenya",
+   "title": "Santa Rosa"
+  },
+  {
+   "reason": "spam",
+   "source": "The Standard Kenya",
+   "title": "Fatuma Hussein"
   },
   {
    "reason": "pas musique",
@@ -5045,6 +5010,16 @@
    "reason": "pas musique",
    "source": "Le Matin Maroc",
    "title": "Hammouchi reçoit le Chef par intérim du service de sécurité de l’État et directeur général du renseignement du Koweït"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Matin Maroc",
+   "title": "Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Matin Maroc",
+   "title": "Les 40 locomotives chinoises de l’ONCF sont arrivées au Maroc"
   },
   {
    "reason": "pas musique",
@@ -5114,17 +5089,17 @@
   {
    "reason": "pas musique",
    "source": "Le Matin Maroc",
+   "title": "La FRMF officialise la fin des fonctions de Jorge Vilda à la tête de la sélection féminine"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le Matin Maroc",
    "title": "Rabat accueille la 4e édition du Forum marocain des Industries culturelles et créatives"
   },
   {
    "reason": "pas musique",
    "source": "Le Matin Maroc",
    "title": "BMCI : Holmarcom prend le contrôle de 66,74% du capital et prépare une OPA obligatoire"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Le Matin Maroc",
-   "title": "La FRMF officialise la fin des fonctions de Jorge Vilda à la tête de la sélection féminine"
   },
   {
    "reason": "pas musique",
@@ -5145,11 +5120,6 @@
    "reason": "pas musique",
    "source": "Le Matin Maroc",
    "title": "Doha a clôturé l’Année culturelle 2026 avec de nouvelles fresques signées par des artistes internationaux"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Le Matin Maroc",
-   "title": "FIFM 2026 : rencontre avec Boubker Fahmi, acteur, dramaturge et scénariste marocain"
   },
   {
    "reason": "pas musique",
@@ -5202,11 +5172,6 @@
    "title": "45 établissements de soins primaires mis en service dans quatre régions"
   },
   {
-   "reason": "pas musique",
-   "source": "Le Matin Maroc",
-   "title": "Système de santé : gouvernance, rentabilité, régulation... les maux et les remèdes"
-  },
-  {
    "reason": "pas Afrique",
    "source": "Guinéenews",
    "title": "Musique guinéenne : le palmarès de la 8e édition des VDMG dévoilé"
@@ -5227,19 +5192,9 @@
    "title": "Dirigeants de labels et d’A&R à suivre : Nigeria et Afrique, 2026"
   },
   {
-   "reason": "pas musique",
-   "source": "Seneweb",
-   "title": "VDMG 2026 : au-delà des trophées, un rendez-vous pour penser l’avenir de l’industrie musicale africaine"
-  },
-  {
    "reason": "pas Afrique",
    "source": "opentroc.com",
    "title": "Madrid devient le cœur battant de la musique latine avec les résidences de Shakira et Bad Bunny 0 photos"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Euronews.com",
-   "title": "Afrique et Amérique latine : les leçons d’un destin économique commun [Business Africa]"
   },
   {
    "reason": "pas musique",
@@ -5270,6 +5225,11 @@
    "reason": "pas musique",
    "source": "CANAL+",
    "title": "Mercato : quelle destination préférez-vous pour Oumar Solet ?"
+  },
+  {
+   "reason": "pas musique",
+   "source": "TF1+",
+   "title": "Star Academy (Émission) | TF1+ Côte d'Ivoire 🇨🇮"
   },
   {
    "reason": "pas musique",
@@ -5322,11 +5282,6 @@
    "title": "Elections - AIP | Leader de l'information de proximité"
   },
   {
-   "reason": "pas Afrique",
-   "source": "Nil Mirum _ Buzz - Actualité - People",
-   "title": "Bamby : origines, tubes et parcours de la reine du dancehall"
-  },
-  {
    "reason": "pas musique",
    "source": "Linfodrome",
    "title": "LINFODROME CONSERVE SON TITRE DE LA MEILLEURE PRESSE DIGITALE IVOIRIENNE"
@@ -5362,6 +5317,11 @@
    "title": "France Inter. . Bien avant ses trois titres de champion du monde de hip-hop freestyle, Rubix incarnait le jeune Michael Jackson, à l'époque "
   },
   {
+   "reason": "spam",
+   "source": "TF1+",
+   "title": "Star Academy"
+  },
+  {
    "reason": "pas musique",
    "source": "CANAL+",
    "title": "Daniel Balavoine : 40 ans déjà"
@@ -5373,13 +5333,13 @@
   },
   {
    "reason": "pas musique",
-   "source": "NRJ Belgique",
-   "title": "Comment Theodora est-elle devenue cette Boss Lady ?"
-  },
-  {
-   "reason": "pas musique",
    "source": "maville.com",
    "title": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Adiac",
+   "title": "Musique : Extra musica zangul en concert au Jeef Monano de Kintélé"
   },
   {
    "reason": "spam",
@@ -5398,18 +5358,13 @@
   },
   {
    "reason": "pas musique",
-   "source": "maville.com",
-   "title": "REPORTAGE. Ebola en République démocratique du Congo : au laboratoire national de Kinshasa, la traque de l’origine du virus"
-  },
-  {
-   "reason": "pas musique",
    "source": "Sports - Orange",
    "title": "Sport en direct, toute l'actualité sportive et résultats"
   },
   {
    "reason": "pas musique",
-   "source": "maville.com",
-   "title": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa"
+   "source": "ACP | Agence Congolaise de Presse",
+   "title": "RDC : Zaïko célèbre ses 57 ans avec Evoloko Lay Lay et Bozi Boziana"
   },
   {
    "reason": "pas Afrique",
@@ -5418,18 +5373,18 @@
   },
   {
    "reason": "pas musique",
-   "source": "ACP | Agence Congolaise de Presse",
-   "title": "RDC : Zaïko célèbre ses 57 ans avec Evoloko Lay Lay et Bozi Boziana"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Mbote - Buzz",
-   "title": "RDC : Félix Tshisekedi ordonne une enquête indépendante de la CNDH sur les détentions présumées au Palais de Marbre"
+   "source": "MSF - Médecins Sans Frontières",
+   "title": "Ebola en RDC : À Butembo, la promotion de la santé face aux insuffisances de la réponse internationale"
   },
   {
    "reason": "pas musique",
    "source": "Kivu Morning Post",
    "title": "Goma : Rayvanny annule sa prestation du 31 décembre au Serena Hotel"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Mbote - Buzz",
+   "title": "RDC : Félix Tshisekedi ordonne une enquête indépendante de la CNDH sur les détentions présumées au Palais de Marbre"
   },
   {
    "reason": "pas musique",
@@ -5468,8 +5423,8 @@
   },
   {
    "reason": "pas musique",
-   "source": "Mbote - Buzz",
-   "title": "RDC – Uvira : « Personne ne contrôle Sange », affirme le porte-parole des FARDC"
+   "source": "Season Media",
+   "title": "Cameroun : élections locales 2027, Elecam s’engage"
   },
   {
    "reason": "pas musique",
@@ -5479,12 +5434,12 @@
   {
    "reason": "pas musique",
    "source": "Season Media",
-   "title": "Cameroun : élections locales 2027, Elecam s’engage"
+   "title": "Cameroun : Enseingement supérieur, 1254 enseignants veulent monter en grade"
   },
   {
    "reason": "pas musique",
-   "source": "Season Media",
-   "title": "Cameroun : Enseingement supérieur, 1254 enseignants veulent monter en grade"
+   "source": "Mbote - Buzz",
+   "title": "RDC – Uvira : « Personne ne contrôle Sange », affirme le porte-parole des FARDC"
   },
   {
    "reason": "pas musique",
@@ -5493,133 +5448,23 @@
   },
   {
    "reason": "pas musique",
+   "source": "Cameroun24",
+   "title": "Racine Sagath n'est plus : l'artiste bikutsi est décédé samedi à l'issue d'un long combat contre la maladie"
+  },
+  {
+   "reason": "pas musique",
    "source": "Camer.be",
    "title": "CRISE Anglophone : Ce que Paul Biya envisage pour désamorcer la bombe"
   },
   {
    "reason": "pas musique",
-   "source": "Season Media",
-   "title": "Cameroun : mise en service des lignes du deuxième corridor électrique de Douala, 60 jours de délai"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Le Desk",
-   "title": "Zama Zama, la nouvelle table maroco-libanaise du Baromètre à Marrakech"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "SNRTnews",
-   "title": "Décès à 72 ans de Mohamed Mounir, star de la musique égyptienne"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Yabiladi.com",
-   "title": "Izza Edéry-Genini réunit 19 films sur les traditions du Maroc dans un coffret DVD"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "La Releve.ma",
-   "title": "Meir Cohen, l’enfant de Mogador qui a porté la musique andalouse marocaine en Israël, revient en tant qu’ambassadeur"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Quid.ma",
-   "title": "De la nouba al-Maya au « maqâm de l’immortalité » - Par Abdeljelil Lahjomri"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "la vérité",
-   "title": "Combien coûte une heure de musique ?"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Femmes du Maroc",
-   "title": "Noël et Nouvel An 2027 : les plus belles adresses pour réveillonner au Maroc"
-  },
-  {
-   "reason": "pas musique",
-   "source": "LeSiteinfo.com",
-   "title": "Décès de Mohamed Mounir, icône de la pop égyptienne"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Le360 - Le média des actualités du Maroc",
-   "title": "Deva Cassel raconte sa retraite silencieuse au Maroc: sept jours sans parler, sans téléphone"
-  },
-  {
-   "reason": "pas musique",
-   "source": "La Vie éco",
-   "title": "ZONA : Derrière le show, les questions qui dérangent"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Lebrief",
-   "title": "« Casablanca, mon amour » : quand la lutte contre le nazisme croise le combat anticolonial"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Brut",
-   "title": "Loin des leurs, ils célèbrent Noël ensemble au Maroc"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "وكالة الأنباء الجزائرية",
-   "title": "Ouverture du 12ème Festival culturel national de musique andalouse"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Labass.net",
-   "title": "Bangkok : Le Maroc fait découvrir la richesse de son patrimoine culturel au public thaïlandais"
-  },
-  {
-   "reason": "pas musique",
-   "source": "La Tribune de Marrakech",
-   "title": "Que faire à Marrakech cette semaine ? L’agenda du 21 au 27 décembre 2026"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "TF1+",
-   "title": "Les docs du week-end - Musique, mode et téléfilms : la passion de Noël"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Webmanagercenter",
-   "title": "Sidi Bouzid lance son premier Festival de la chanson engagée"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "l'Informé",
-   "title": "Hachette condamné à payer 5 millions, Pernod Ricard investit dans la musique... les télex de l’Informé"
-  },
-  {
-   "reason": "pas musique",
-   "source": "RFI",
-   "title": "Cheb Mimo, à la recherche des artistes tunisiens oubliés"
-  },
-  {
-   "reason": "pas musique",
-   "source": "www.horizons.dz",
-   "title": "De la berceuse à l’amphithéâtre: L’urgence d’une didactique des répertoires algériens"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Vietnam.vn",
-   "title": "Le rythme du monde dans l'âme du désert algérien."
-  },
-  {
-   "reason": "pas musique",
-   "source": "Visas & Voyages Algérie",
-   "title": "L’acteur français Dany Boon veut découvrir la Kabylie lors d'un voyage en Algérie avec ses frères"
+   "source": "Ver Angola",
+   "title": "5th edition of the Passos da Fé Ballet Festival"
   },
   {
    "reason": "pas musique",
    "source": "Ver Angola",
    "title": "5.ª edição do Festival de Ballet Passos da Fé"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Ver Angola",
-   "title": "5th edition of the Passos da Fé Ballet Festival"
   },
   {
    "reason": "pas musique",
@@ -5675,6 +5520,11 @@
    "reason": "pas musique",
    "source": "Ver Angola",
    "title": "1.ª edição do PetroFest"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Ver Angola",
+   "title": "Artigos Lusa/VerAngola"
   },
   {
    "reason": "pas musique",
@@ -5769,11 +5619,6 @@
   {
    "reason": "pas musique",
    "source": "Ver Angola",
-   "title": "Diariamente, o melhor de Angola"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Ver Angola",
    "title": "Artigos Tatiana Costa - Ver Angola"
   },
   {
@@ -5794,17 +5639,122 @@
   {
    "reason": "pas musique",
    "source": "Ver Angola",
+   "title": "Diariamente, o melhor de Angola"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Ver Angola",
    "title": "Natal à nossa maneira: por que não colocamos a nossa identidade à mesa?"
   },
   {
    "reason": "pas musique",
-   "source": "The Guardian Nigeria News",
-   "title": "Miracle in the Chaos: Oyin on the Night Ife Was Born and Why She’s Done Seeking Industry Acceptance"
+   "source": "Le Desk",
+   "title": "Zama Zama, la nouvelle table maroco-libanaise du Baromètre à Marrakech"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "SNRTnews",
+   "title": "Décès à 72 ans de Mohamed Mounir, star de la musique égyptienne"
   },
   {
    "reason": "pas musique",
-   "source": "Legit.ng",
-   "title": "2Baba weighs in on stream farming, calls practice unfair"
+   "source": "Yabiladi.com",
+   "title": "Izza Edéry-Genini réunit 19 films sur les traditions du Maroc dans un coffret DVD"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "La Releve.ma",
+   "title": "Meir Cohen, l’enfant de Mogador qui a porté la musique andalouse marocaine en Israël, revient en tant qu’ambassadeur"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "la vérité",
+   "title": "Combien coûte une heure de musique ?"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Femmes du Maroc",
+   "title": "Noël et Nouvel An 2027 : les plus belles adresses pour réveillonner au Maroc"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Le360 - Le média des actualités du Maroc",
+   "title": "Deva Cassel raconte sa retraite silencieuse au Maroc: sept jours sans parler, sans téléphone"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Lebrief",
+   "title": "« Casablanca, mon amour » : quand la lutte contre le nazisme croise le combat anticolonial"
+  },
+  {
+   "reason": "pas musique",
+   "source": "La Vie éco",
+   "title": "ZONA : Derrière le show, les questions qui dérangent"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "وكالة الأنباء الجزائرية",
+   "title": "Ouverture du 12ème Festival culturel national de musique andalouse"
+  },
+  {
+   "reason": "pas musique",
+   "source": "franceinfo",
+   "title": "Créations historiques d'ambassades entre Israël et le Maroc"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Labass.net",
+   "title": "Bangkok : Le Maroc fait découvrir la richesse de son patrimoine culturel au public thaïlandais"
+  },
+  {
+   "reason": "pas musique",
+   "source": "SNRTnews",
+   "title": "Décès de Hilal Ferdaoussi, joueur du FUS de Rabat, dans un accident de la route près de Settat"
+  },
+  {
+   "reason": "pas musique",
+   "source": "La Tribune de Marrakech",
+   "title": "Que faire à Marrakech cette semaine ? L’agenda du 21 au 27 décembre 2026"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "TF1+",
+   "title": "Les docs du week-end - Musique, mode et téléfilms : la passion de Noël"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Bourse Direct",
+   "title": "Décès à 72 ans de Mohamed Mounir, star de la musique égyptienne"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "Webmanagercenter",
+   "title": "Sidi Bouzid lance son premier Festival de la chanson engagée"
+  },
+  {
+   "reason": "spam",
+   "source": "TF1+",
+   "title": "Star Academy"
+  },
+  {
+   "reason": "pas musique",
+   "source": "RFI",
+   "title": "Cheb Mimo, à la recherche des artistes tunisiens oubliés"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "l'Informé",
+   "title": "Hachette condamné à payer 5 millions, Pernod Ricard investit dans la musique... les télex de l’Informé"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "El Moudjahid",
+   "title": "Culture — Musique symphonique : création de l’Orchestre philharmonique international"
+  },
+  {
+   "reason": "pas musique",
+   "source": "www.horizons.dz",
+   "title": "De la berceuse à l’amphithéâtre: L’urgence d’une didactique des répertoires algériens"
   },
   {
    "reason": "pas Afrique",
@@ -5828,13 +5778,13 @@
   },
   {
    "reason": "pas musique",
-   "source": "Vanguard News",
-   "title": "Two decades of MTN investment offer lessons for corporate Nigeria"
+   "source": "Blueprint Newspapers",
+   "title": "2026 celebrity feuds, glitz, weddings, tragedies and milestones"
   },
   {
    "reason": "pas musique",
-   "source": "The Guardian Nigeria News",
-   "title": "Jeriq, Erigga, Dremo feature on GTS 40k’s new EP, ‘Baddman Killa’"
+   "source": "Vanguard News",
+   "title": "Two decades of MTN investment offer lessons for corporate Nigeria"
   },
   {
    "reason": "pas musique",
@@ -5860,6 +5810,11 @@
    "reason": "pas Afrique",
    "source": "InterSpace Music Distribution",
    "title": "Why Free Music Registration Does Not Set Streaming Royalties"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "InterSpace Music Distribution",
+   "title": "Music Label Hiring: Define the Work Before the Role"
   },
   {
    "reason": "pas musique",
@@ -5889,7 +5844,7 @@
   {
    "reason": "pas musique",
    "source": "InterSpace Music Distribution",
-   "title": "Flytime Fest Books Aṣa and Babyface for December 23 in Lagos"
+   "title": "IPRS’s 8.5% Growth Is Smaller Than Its Accounting Change"
   },
   {
    "reason": "pas Afrique",
@@ -5914,22 +5869,12 @@
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
-   "title": "Cardinal X25 - Thando Ft. Farian Musiq SA | MP3 Download"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
    "title": "Busta 929 - Mmapula Ft. Mzu M | MP3 Download"
   },
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
    "title": "Luzyo Keys - 3000 Volts Ft. Ray&Jay & Shaun Stylist | MP3 Download"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
-   "title": "Sandy6eats – Lilizela | MP3 Download"
   },
   {
    "reason": "pas musique",
@@ -5945,6 +5890,11 @@
    "reason": "pas musique",
    "source": "Voxtrendy",
    "title": "Stixx - Saba Ft. Babalwa M & Sia Mzizi | MP3 Download"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Voxtrendy",
+   "title": "Cardinal X25 - Thando Ft. Farian Musiq SA | MP3 Download"
   },
   {
    "reason": "pas musique",
@@ -5968,11 +5918,6 @@
   },
   {
    "reason": "pas musique",
-   "source": "Six9ja",
-   "title": "Justin99 – Restart Audio"
-  },
-  {
-   "reason": "pas musique",
    "source": "Voxtrendy",
    "title": "Alikiba – Oleh Oleh Ft. TitoM & Maline Aura"
   },
@@ -5984,7 +5929,17 @@
   {
    "reason": "pas musique",
    "source": "Six9ja",
+   "title": "Justin99 – Restart Audio"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Six9ja",
    "title": "Alikiba – Oleh Oleh Ft. TitoM & Maline Aura"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Voxtrendy",
+   "title": "Sandy6eats – Lilizela | MP3 Download"
   },
   {
    "reason": "pas musique",
@@ -6008,13 +5963,13 @@
   },
   {
    "reason": "pas musique",
-   "source": "Glamour South Africa",
-   "title": "Akio, Xowie, Rowlene and KLA join WAV Festival 2027 as full line-up drops"
+   "source": "Modern Ghana",
+   "title": "Diaspora Homecoming 2026 celebrates Ghanaian heritage at Black Star Square"
   },
   {
    "reason": "pas musique",
-   "source": "Modern Ghana",
-   "title": "Diaspora Homecoming 2026 celebrates Ghanaian heritage at Black Star Square"
+   "source": "Glamour South Africa",
+   "title": "Akio, Xowie, Rowlene and KLA join WAV Festival 2027 as full line-up drops"
   },
   {
    "reason": "pas musique",
@@ -6028,11 +5983,6 @@
   },
   {
    "reason": "pas musique",
-   "source": "Gulf Business",
-   "title": "Abu Dhabi’s new medical drone service: How will it change medical sample deliveries?"
-  },
-  {
-   "reason": "pas musique",
    "source": "ANI News",
    "title": "India hands over 12,000 HPV diagnostic kits to Somalia, reaffirms healthcare partnership"
   },
@@ -6043,11 +5993,6 @@
   },
   {
    "reason": "pas musique",
-   "source": "Tech Build Africa",
-   "title": "LG Turns Up the Volume on Entertainment with Bigger Sound Experiences for Nigerians"
-  },
-  {
-   "reason": "pas musique",
    "source": "Vanguard News",
    "title": "Nigerians urged to embrace digital payments"
   },
@@ -6055,6 +6000,11 @@
    "reason": "pas Afrique",
    "source": "Nilepost",
    "title": "Nile Special Backs Safari Beats Concert as T.O.K. Headlines Dancehall Experience"
+  },
+  {
+   "reason": "pas Afrique",
+   "source": "stupidDOPE",
+   "title": "Artwork Sounds & Hypaphonik - 'REVIVAL II' Full Album Stream"
   },
   {
    "reason": "pas musique",
@@ -6074,12 +6024,7 @@
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
-   "title": "Zlatan, Shoday & Peruzzi – 9-5 (Motion Boys) Lyrics"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
-   "title": "Prince Luv – Over Ft. Yo Maps | MP3 Download"
+   "title": "L.A.X – Bolonese"
   },
   {
    "reason": "pas musique",
@@ -6089,12 +6034,27 @@
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
-   "title": "Aspino Boy – DIS MUS BE LOVE Ft Eddy Kenzo & Ugaboys"
+   "title": "Prince Luv – Over Ft Yo Maps"
   },
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
    "title": "Kell Kay – Don’t Call Ft. Temwah & Yo Maps"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Voxtrendy",
+   "title": "Aspino Boy – DIS MUS BE LOVE Ft Eddy Kenzo & Ugaboys"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Voxtrendy",
+   "title": "Chloe – All I Think About On Christmas Ft. Halle"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Voxtrendy",
+   "title": "Chii_machine – Addicted Ft. Beepee D RapGod | MP3 Download"
   },
   {
    "reason": "pas musique",
@@ -6109,12 +6069,12 @@
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
-   "title": "Chloe – All I Think About On Christmas Ft. Halle"
+   "title": "JC kalinks – My Baby Ft. Bobby East"
   },
   {
    "reason": "pas musique",
-   "source": "Voxtrendy",
-   "title": "Stans - Moyo Ft. Marioo | MP3 Download"
+   "source": "stupidDOPE",
+   "title": "Royal MusiQ - 'Helaa' Official Audio"
   },
   {
    "reason": "pas musique",
@@ -6159,17 +6119,7 @@
   {
    "reason": "pas musique",
    "source": "Voxtrendy",
-   "title": "Fat Papi - FREAKED OUT Ft. Prodshushy | MP3 Download"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
    "title": "MOEC – Ewu Oji Ft. Kolaboy | MP3 Download"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
-   "title": "Tygr – Did You Pray Today"
   },
   {
    "reason": "pas musique",
@@ -6195,11 +6145,6 @@
    "reason": "pas musique",
    "source": "Voxtrendy",
    "title": "Toluwanisings – Unreserved praise 4"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Voxtrendy",
-   "title": "Cojo Rae – Iskoki"
   },
   {
    "reason": "pas musique",
@@ -6243,6 +6188,11 @@
   },
   {
    "reason": "pas musique",
+   "source": "Vistanaij",
+   "title": "Picazo - Alubarika | MP3 Audio Download"
+  },
+  {
+   "reason": "pas musique",
    "source": "TrendyHipHop",
    "title": "ApreeL – God Ar Beg Ft Drizilik"
   },
@@ -6264,7 +6214,12 @@
   {
    "reason": "pas musique",
    "source": "Vistanaij",
-   "title": "John Fadejola - You Are Worthy | MP3 Audio Download"
+   "title": "John Fadejola - You Are Worthy (Audio)"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Vistanaij",
+   "title": "Swayvee - Sexxy | MP3 Audio Download"
   },
   {
    "reason": "pas musique",
@@ -6324,11 +6279,6 @@
   {
    "reason": "pas Afrique",
    "source": "Orange Actualités",
-   "title": "1min30 de Fête de la musique à Paris"
-  },
-  {
-   "reason": "pas Afrique",
-   "source": "Orange Actualités",
    "title": "\"No photo, no video\" : en concert moins de téléphones pour vivre l'\"instant présent\""
   },
   {
@@ -6352,11 +6302,6 @@
    "title": "\"Papa chanteur, papa violeur\" : un concert de Jean-Luc Lahaye à Paris perturbé par des Femen"
   },
   {
-   "reason": "pas musique",
-   "source": "Sports - Orange",
-   "title": "Messi : « Je sens que c'était le bon moment »"
-  },
-  {
    "reason": "pas Afrique",
    "source": "Orange Actualités",
    "title": "Shakira annule deux concerts de sa tournée au Brésil"
@@ -6373,43 +6318,18 @@
   },
   {
    "reason": "pas musique",
-   "source": "Sports - Orange",
-   "title": "PSG : Et si c'était Ndjantou la recrue ?"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Orange Actualités",
-   "title": "Clint Eastwood, le dernier grand classique américain"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sports - Orange",
-   "title": "Bordeaux : Giresse, le bel hommage"
-  },
-  {
-   "reason": "pas musique",
    "source": "Orange Actualités",
    "title": "Plainte contre Cyril Hanouna pour transphobie"
   },
   {
    "reason": "pas musique",
    "source": "Sports - Orange",
-   "title": "Liverpool : Mauvaise nouvelle pour Hugo Ekitike"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sports - Orange",
-   "title": "Mahamadou Nagida met le Stade Rennais devant face à Sablé"
+   "title": "Lorient reçoit une offre pour Bamba"
   },
   {
    "reason": "pas Afrique",
    "source": "Orange Actualités",
    "title": "TeddyBear, révélation de l'année et grand favori des Victoires de la Musique"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Orange Actualités",
-   "title": "Clint Eastwood, la face cachée du héros américain"
   },
   {
    "reason": "pas musique",
@@ -6437,9 +6357,19 @@
    "title": "Cette chanteuse connue mondialement va donner un concert exceptionnel à 2h30 de Nice"
   },
   {
+   "reason": "pas Afrique",
+   "source": "Orange Actualités",
+   "title": "À Épernay, Noël se chante aussi en ukrainien"
+  },
+  {
    "reason": "pas musique",
    "source": "Orange Actualités",
    "title": "Trois questions au Père Noël avant la distribution des cadeaux"
+  },
+  {
+   "reason": "pas musique",
+   "source": "martinique.franceantilles.fr",
+   "title": "Orange fait danser les résidents des Ehpad"
   },
   {
    "reason": "pas musique",
@@ -6449,17 +6379,7 @@
   {
    "reason": "pas musique",
    "source": "Orange Actualités",
-   "title": "Clint Eastwood : les relations du cinéaste avec la France"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Sports - Orange",
-   "title": "Lorient reçoit une offre pour Bamba"
-  },
-  {
-   "reason": "pas musique",
-   "source": "Orange Actualités",
-   "title": "Clint Eastwood par les photographes de Nice-Matin"
+   "title": "Cyberattaques en France, données volées: comment bien se protéger ?"
   },
   {
    "reason": "pas musique",
@@ -6469,7 +6389,17 @@
   {
    "reason": "pas musique",
    "source": "Orange Actualités",
+   "title": "Cuba: les habitants inquiets concernant une éventuelle attaque américaine"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
    "title": "Elections présidentielles françaises en 2027 : comment s'organiser ?"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "Fêtes de Noël : découvrez les célébrations à travers le monde !"
   },
   {
    "reason": "pas musique",
@@ -6483,13 +6413,38 @@
   },
   {
    "reason": "pas musique",
-   "source": "martinique.franceantilles.fr",
-   "title": "Orange fait danser les résidents des Ehpad"
+   "source": "Orange Actualités",
+   "title": "Cadeaux de Noël : plus difficile de gâter les pères ?"
   },
   {
    "reason": "pas musique",
    "source": "Orange Actualités",
-   "title": "Liban : la mobilisation du Hezbollah s'intensifie à Beyrouth"
+   "title": "Présidentielle française avancée d'une semaine, des réactions mitigées"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "L'heure est à l'ouverture des cadeaux de Noël"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "Bébés défenestrés: hommage aux jumelles à Pantin"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "La détresse des palestiniens à Gaza submergés par les intempéries"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "Bolivie : des mineurs secourus dans une mine d'or inondée"
+  },
+  {
+   "reason": "pas musique",
+   "source": "Orange Actualités",
+   "title": "Pénurie de foin: les centres équestres s'inquiètent"
   }
  ]
 }
